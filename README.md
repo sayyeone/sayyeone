@@ -39,16 +39,16 @@ I enjoy crafting clean, high-performance web interfaces while exploring intellig
 
 <p align="center">
   <a href="https://adistyfatika.my.id" target="_blank">
-    <img src="https://api.gitlytics.dev/api/badge/static.svg?label=Portfolio&message=adistyfatika.my.id&color=pink&variant=clay&shape=pill&theme=catppuccin-mocha" alt="Portfolio" />
+    <img src="https://api.gitlytics.dev/api/badge/static.svg?label=Portfolio&message=adistyfatika.my.id&variant=clay&shape=pill&theme=synthwave84" alt="Portfolio" />
   </a>
   <a href="mailto:iamadistyfa002@gmail.com">
-    <img src="https://api.gitlytics.dev/api/badge/static.svg?label=Email&message=iamadistyfa002%40gmail.com&color=rose&variant=clay&shape=pill&theme=catppuccin-mocha" alt="Email" />
+    <img src="https://api.gitlytics.dev/api/badge/static.svg?label=Email&message=iamadistyfa002%40gmail.com&variant=clay&shape=pill&theme=synthwave84" alt="Email" />
   </a>
   <a href="https://www.linkedin.com/search/results/all/?keywords=Adisty%20Fatika%20Ardani" target="_blank">
-    <img src="https://api.gitlytics.dev/api/badge/static.svg?label=LinkedIn&message=Adisty%20Fatika%20Ardani&color=blue&variant=clay&shape=pill&theme=catppuccin-mocha" alt="LinkedIn" />
+    <img src="https://api.gitlytics.dev/api/badge/static.svg?label=LinkedIn&message=Adisty%20Fatika%20Ardani&variant=clay&shape=pill&theme=rose-pine" alt="LinkedIn" />
   </a>
   <a href="https://github.com/sayyeone?tab=repositories" target="_blank">
-    <img src="https://api.gitlytics.dev/api/badge/static.svg?label=GitHub&message=%40sayyeone&color=purple&variant=clay&shape=pill&theme=catppuccin-mocha" alt="GitHub" />
+    <img src="https://api.gitlytics.dev/api/badge/static.svg?label=GitHub&message=%40sayyeone&variant=clay&shape=pill&theme=synthwave84" alt="GitHub" />
   </a>
 </p>
 
