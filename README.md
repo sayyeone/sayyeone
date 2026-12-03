@@ -48,7 +48,7 @@ I enjoy crafting clean, high-performance web interfaces while exploring intellig
     <img src="https://api.gitlytics.dev/api/badge/static.svg?label=LinkedIn&message=Adisty%20Fatika%20Ardani&variant=clay&shape=pill&theme=rose-pine" alt="LinkedIn" />
   </a>
   <a href="https://github.com/sayyeone?tab=repositories" target="_blank">
-    <img src="https://api.gitlytics.dev/api/badge/static.svg?label=GitHub&message=%40sayyeone&variant=clay&shape=pill&theme=synthwave84" alt="GitHub" />
+    <img src="https://api.gitlytics.dev/api/badge/static.svg?label=GitHub&message=%40sayyeone&variant=clay&shape=pill&theme=horizon" alt="GitHub" />
   </a>
 </p>
 
