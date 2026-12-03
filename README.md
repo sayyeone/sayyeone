@@ -12,7 +12,7 @@
 
 <br />
 
-<!-- HERO BANNER (with animated marquee: Web Developer, AI Researcher, Frontend Engineer) -->
+<!-- HERO BANNER (with auto-typing roles & animated marquee) -->
 <div align="center">
   <img src="./header.svg/hero-banner.svg" width="100%" alt="Adisty Fatika — Frontend Engineer, Web Developer & AI Researcher" />
 </div>
@@ -22,6 +22,30 @@
 <!-- FRONTEND DEVELOPMENT ARCHITECTURE -->
 <div align="center">
   <img src="./header.svg/frontend-architecture.svg" width="100%" alt="Frontend Development Architecture" />
+</div>
+
+---
+
+## 💻 Spent My Time
+
+<div align="center">
+  <img src="./header.svg/spent-my-time.svg" width="100%" alt="Spent My Time — Design, Coding, Deployment & Real Daily Contributions" />
+</div>
+
+---
+
+## 💬 Connect & Collaborate
+
+<div align="center">
+  <img src="./header.svg/connect-collaborate.svg" width="100%" alt="Connect & Collaborate — Email, Indonesia, Portfolio & LinkedIn" />
+</div>
+
+---
+
+## 📊 GitHub Stats & Real Commits
+
+<div align="center">
+  <img src="./header.svg/github-stats.svg" width="100%" alt="Real GitHub Stats & Commits for @sayyeone" />
 </div>
 
 ---
@@ -101,30 +125,6 @@ I enjoy crafting clean, high-performance web interfaces while exploring intellig
     </td>
   </tr>
 </table>
-
----
-
-## 💻 Spent My Time
-
-<div align="center">
-  <img src="./header.svg/spent-my-time.svg" width="100%" alt="Spent My Time — Design, Coding, Deployment & Real Daily Contributions" />
-</div>
-
----
-
-## 💬 Connect & Collaborate
-
-<div align="center">
-  <img src="./header.svg/connect-collaborate.svg" width="100%" alt="Connect & Collaborate — Email, Indonesia, Portfolio & LinkedIn" />
-</div>
-
----
-
-## 📊 GitHub Stats & Real Commits
-
-<div align="center">
-  <img src="./header.svg/github-stats.svg" width="100%" alt="Real GitHub Stats & Commits for @sayyeone" />
-</div>
 
 <br />
 
