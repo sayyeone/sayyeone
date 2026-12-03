@@ -87,18 +87,18 @@ I enjoy crafting clean, high-performance web interfaces while exploring intellig
       <h3>🌸 <a href="https://github.com/sayyeone/dollyverse-landing">dollyverse-landing</a> &amp; <a href="https://github.com/sayyeone/dollyverse-cms">dollyverse-cms</a></h3>
       <p>Landing page and CMS web platform for KUB Dollyverse, showcasing products, services, training pages, and responsive modern UI components.</p>
       <p>
-        <img src="https://api.gitlytics.dev/api/logos/javascript.svg?variant=clay&shape=squircle&theme=synthwave-84&v=2" alt="JavaScript" />
-        <img src="https://api.gitlytics.dev/api/logos/react.svg?variant=clay&shape=squircle&theme=synthwave-84&v=2" alt="React" />
-        <img src="https://api.gitlytics.dev/api/logos/tailwindcss.svg?variant=clay&shape=squircle&theme=synthwave-84&v=2" alt="Tailwind CSS" />
+        <img src="https://api.gitlytics.dev/api/badge/static.svg?label=Stack&message=JavaScript&color=amber&variant=clay&shape=pill&theme=synthwave-84" alt="JavaScript" />
+        <img src="https://api.gitlytics.dev/api/badge/static.svg?label=UI&message=React&color=cyan&variant=clay&shape=pill&theme=synthwave-84" alt="React" />
+        <img src="https://api.gitlytics.dev/api/badge/static.svg?label=CSS&message=Tailwind&color=pink&variant=clay&shape=pill&theme=synthwave-84" alt="Tailwind" />
       </p>
     </td>
     <td width="50%" valign="top">
       <h3>🎀 <a href="https://github.com/sayyeone/WasteRoute">WasteRoute</a> &amp; <a href="https://github.com/sayyeone/modul-praktikum-strukdat-if">Data Structures</a></h3>
       <p>AI &amp; algorithmic research projects including intelligent waste routing in Jupyter Notebook and C++ data structures practical modules.</p>
       <p>
-        <img src="https://api.gitlytics.dev/api/logos/jupyter.svg?variant=clay&shape=squircle&theme=synthwave-84&v=2" alt="Jupyter" />
-        <img src="https://api.gitlytics.dev/api/logos/python.svg?variant=clay&shape=squircle&theme=synthwave-84&v=2" alt="Python" />
-        <img src="https://api.gitlytics.dev/api/logos/cplusplus.svg?variant=clay&shape=squircle&theme=synthwave-84&v=2" alt="C++" />
+        <img src="https://api.gitlytics.dev/api/badge/static.svg?label=ML&message=Jupyter&color=orange&variant=clay&shape=pill&theme=synthwave-84" alt="Jupyter" />
+        <img src="https://api.gitlytics.dev/api/badge/static.svg?label=AI&message=Python&color=blue&variant=clay&shape=pill&theme=synthwave-84" alt="Python" />
+        <img src="https://api.gitlytics.dev/api/badge/static.svg?label=Algo&message=C%2B%2B&color=purple&variant=clay&shape=pill&theme=synthwave-84" alt="C++" />
       </p>
     </td>
   </tr>
