@@ -1,15 +1,15 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 830" width="1200" height="830" role="img" aria-labelledby="t d">
   <title id="t">GitHub Stats &amp; Real Commits — Adisty Fatika (@sayyeone)</title>
-  <desc id="d">Real GitHub statistics for @sayyeone: 399 total contributions, 6-day longest streak, 54 public repositories, hourly commit activity (UTC+7), top languages, and recent commits.</desc>
+  <desc id="d">Real GitHub statistics for @sayyeone: 400 total contributions, 6-day longest streak, 54 public repositories, hourly commit activity (UTC+7), top languages, and recent commits.</desc>
   <style>
     text { font-family: 'Segoe UI', Inter, system-ui, -apple-system, Arial, sans-serif; font-variant-numeric: tabular-nums; }
     .mono { font-family: 'JetBrains Mono', 'SFMono-Regular', Consolas, monospace; }
     .b { transform-box: fill-box; transform-origin: 50% 100%; }
     #content { animation: master 14s infinite; }
     @keyframes master { 0% { opacity: 0; } 3% { opacity: 1; } 94% { opacity: 1; } 98% { opacity: 0; } 100% { opacity: 0; } }
-    @keyframes k1 { 0%,3.5% { transform: translateY(0px); animation-timing-function: cubic-bezier(.2,.8,.2,1); } 16%,100% { transform: translateY(-1310.4px); } }
-    @keyframes k2 { 0%,4.5% { transform: translateY(0px); animation-timing-function: cubic-bezier(.2,.8,.2,1); } 17%,100% { transform: translateY(-1915.2px); } }
-    @keyframes k3 { 0%,5.5% { transform: translateY(0px); animation-timing-function: cubic-bezier(.2,.8,.2,1); } 18%,100% { transform: translateY(-1915.2px); } }
+    @keyframes k1 { 0%,3.5% { transform: translateY(0px); animation-timing-function: cubic-bezier(.2,.8,.2,1); } 16%,100% { transform: translateY(-1411.2px); } }
+    @keyframes k2 { 0%,4.5% { transform: translateY(0px); animation-timing-function: cubic-bezier(.2,.8,.2,1); } 17%,100% { transform: translateY(-1008.0px); } }
+    @keyframes k3 { 0%,5.5% { transform: translateY(0px); animation-timing-function: cubic-bezier(.2,.8,.2,1); } 18%,100% { transform: translateY(-1008.0px); } }
     @keyframes k4 { 0%,4.6% { stroke-dashoffset: 389.56; animation-timing-function: cubic-bezier(.2,.8,.2,1); } 17%,100% { stroke-dashoffset: 0; } }
     @keyframes k5 { 0%,17% { opacity: 0; } 20%,100% { opacity: 1; } }
     @keyframes k6 { 0%,4.6% { transform: translateY(0px); animation-timing-function: cubic-bezier(.2,.8,.2,1); } 17%,100% { transform: translateY(-1030.4px); } }
@@ -82,7 +82,7 @@
     <text x="68" y="138" font-size="15" font-weight="600" fill="#D8A7CC">Total contributions</text>
     <clipPath id="c_total"><rect x="64" y="156" width="144" height="81"/></clipPath>
     <g clip-path="url(#c_total)">
-      <g style="animation:k1 14s infinite;transform:translateY(-1310.4px)"><text x="90.5" y="218.0" text-anchor="middle" font-size="72" font-weight="800" fill="url(#numfill)">0</text>
+      <g style="animation:k1 14s infinite;transform:translateY(-1411.2px)"><text x="90.5" y="218.0" text-anchor="middle" font-size="72" font-weight="800" fill="url(#numfill)">0</text>
 <text x="90.5" y="318.8" text-anchor="middle" font-size="72" font-weight="800" fill="url(#numfill)">1</text>
 <text x="90.5" y="419.6" text-anchor="middle" font-size="72" font-weight="800" fill="url(#numfill)">2</text>
 <text x="90.5" y="520.4" text-anchor="middle" font-size="72" font-weight="800" fill="url(#numfill)">3</text>
@@ -102,7 +102,7 @@
 <text x="90.5" y="1931.6" text-anchor="middle" font-size="72" font-weight="800" fill="url(#numfill)">7</text>
 <text x="90.5" y="2032.4" text-anchor="middle" font-size="72" font-weight="800" fill="url(#numfill)">8</text>
 <text x="90.5" y="2133.2" text-anchor="middle" font-size="72" font-weight="800" fill="url(#numfill)">9</text></g>
-      <g style="animation:k2 14s infinite;transform:translateY(-1915.2px)"><text x="135.5" y="218.0" text-anchor="middle" font-size="72" font-weight="800" fill="url(#numfill)">0</text>
+      <g style="animation:k2 14s infinite;transform:translateY(-1008.0px)"><text x="135.5" y="218.0" text-anchor="middle" font-size="72" font-weight="800" fill="url(#numfill)">0</text>
 <text x="135.5" y="318.8" text-anchor="middle" font-size="72" font-weight="800" fill="url(#numfill)">1</text>
 <text x="135.5" y="419.6" text-anchor="middle" font-size="72" font-weight="800" fill="url(#numfill)">2</text>
 <text x="135.5" y="520.4" text-anchor="middle" font-size="72" font-weight="800" fill="url(#numfill)">3</text>
@@ -122,7 +122,7 @@
 <text x="135.5" y="1931.6" text-anchor="middle" font-size="72" font-weight="800" fill="url(#numfill)">7</text>
 <text x="135.5" y="2032.4" text-anchor="middle" font-size="72" font-weight="800" fill="url(#numfill)">8</text>
 <text x="135.5" y="2133.2" text-anchor="middle" font-size="72" font-weight="800" fill="url(#numfill)">9</text></g>
-      <g style="animation:k3 14s infinite;transform:translateY(-1915.2px)"><text x="180.5" y="218.0" text-anchor="middle" font-size="72" font-weight="800" fill="url(#numfill)">0</text>
+      <g style="animation:k3 14s infinite;transform:translateY(-1008.0px)"><text x="180.5" y="218.0" text-anchor="middle" font-size="72" font-weight="800" fill="url(#numfill)">0</text>
 <text x="180.5" y="318.8" text-anchor="middle" font-size="72" font-weight="800" fill="url(#numfill)">1</text>
 <text x="180.5" y="419.6" text-anchor="middle" font-size="72" font-weight="800" fill="url(#numfill)">2</text>
 <text x="180.5" y="520.4" text-anchor="middle" font-size="72" font-weight="800" fill="url(#numfill)">3</text>
@@ -143,7 +143,7 @@
 <text x="180.5" y="2032.4" text-anchor="middle" font-size="72" font-weight="800" fill="url(#numfill)">8</text>
 <text x="180.5" y="2133.2" text-anchor="middle" font-size="72" font-weight="800" fill="url(#numfill)">9</text></g>
     </g>
-    <text x="68" y="260" font-size="13" font-weight="600" fill="#FF9ED0">Oct 2024 to present (289 last year)</text>
+    <text x="68" y="260" font-size="13" font-weight="600" fill="#FF9ED0">Oct 2024 to present (290 last year)</text>
 
     <rect x="360" y="96" width="480" height="190" rx="20" fill="#FFFFFF" fill-opacity="0.04" stroke="url(#tileEdge)" stroke-width="1.4"/>
     <circle cx="472" cy="191" r="62" fill="none" stroke="#FFFFFF" stroke-opacity="0.1" stroke-width="10"/>
@@ -253,8 +253,8 @@
 <rect class="b" x="754.8" y="466.2" width="26" height="5.8" rx="5" fill="url(#bar)" style="animation:kb15 14s infinite"/>
 <rect class="b" x="797.7" y="469.0" width="26" height="3.0" rx="5" fill="url(#bar)" style="animation:kb16 14s infinite"/>
 <rect class="b" x="840.5" y="466.2" width="26" height="5.8" rx="5" fill="url(#bar)" style="animation:kb17 14s infinite"/>
-<rect class="b" x="883.3" y="437.5" width="26" height="34.5" rx="5" fill="url(#bar)" style="animation:kb18 14s infinite"/>
-<rect class="b" x="926.2" y="414.5" width="26" height="57.5" rx="5" fill="url(#barPeak)" style="animation:kb19 14s infinite"/>
+<rect class="b" x="883.3" y="449.0" width="26" height="23.0" rx="5" fill="url(#bar)" style="animation:kb18 14s infinite"/>
+<rect class="b" x="926.2" y="403.0" width="26" height="69.0" rx="5" fill="url(#barPeak)" style="animation:kb19 14s infinite"/>
 <rect class="b" x="969.0" y="380.0" width="26" height="92.0" rx="5" fill="url(#barPeak)" style="animation:kb20 14s infinite"/>
 <rect class="b" x="1011.8" y="414.5" width="26" height="57.5" rx="5" fill="url(#barPeak)" style="animation:kb21 14s infinite"/>
 <rect class="b" x="1054.7" y="426.0" width="26" height="46.0" rx="5" fill="url(#barPeak)" style="animation:kb22 14s infinite"/>
@@ -282,33 +282,33 @@
       <g transform="translate(636, 612)">
     <rect width="498" height="36" rx="9" fill="#FF7AC6" fill-opacity="0.06" stroke="#FF7AC6" stroke-opacity="0.22"/>
     <rect x="8" y="7" width="66" height="22" rx="6" fill="#FF7AC6" fill-opacity="0.18"/>
-    <text class="mono" x="41" y="22" text-anchor="middle" font-size="11.5" font-weight="700" fill="#FF9ED0">0c04408</text>
+    <text class="mono" x="41" y="22" text-anchor="middle" font-size="11.5" font-weight="700" fill="#FF9ED0">d7e5172</text>
     <text class="mono" x="84" y="16" font-size="11.5" font-weight="700" fill="#C084FC">sayyeone</text>
-    <text class="sans" x="488" y="16" text-anchor="end" font-size="11" fill="#A67BA8">2026-12-03 19:05 WIB</text>
-    <text class="sans" x="84" y="31" font-size="12" fill="#F8E7F2">style: use kawaii 3D clay pill badges from widget...</text>
+    <text class="sans" x="488" y="16" text-anchor="end" font-size="11" fill="#A67BA8">2026-12-03 19:07 WIB</text>
+    <text class="sans" x="84" y="31" font-size="12" fill="#F8E7F2">style: use original tech stack icons via skillico...</text>
   </g>
   <g transform="translate(636, 656)">
     <rect width="498" height="36" rx="9" fill="#FF7AC6" fill-opacity="0.06" stroke="#FF7AC6" stroke-opacity="0.22"/>
     <rect x="8" y="7" width="66" height="22" rx="6" fill="#FF7AC6" fill-opacity="0.18"/>
-    <text class="mono" x="41" y="22" text-anchor="middle" font-size="11.5" font-weight="700" fill="#FF9ED0">7d02363</text>
+    <text class="mono" x="41" y="22" text-anchor="middle" font-size="11.5" font-weight="700" fill="#FF9ED0">6847855</text>
     <text class="mono" x="84" y="16" font-size="11.5" font-weight="700" fill="#C084FC">sayyeone</text>
-    <text class="sans" x="488" y="16" text-anchor="end" font-size="11" fill="#A67BA8">2026-12-03 19:03 WIB</text>
+    <text class="sans" x="488" y="16" text-anchor="end" font-size="11" fill="#A67BA8">2026-12-03 19:06 WIB</text>
     <text class="sans" x="84" y="31" font-size="12" fill="#F8E7F2">chore: update real GitHub commit stats</text>
   </g>
   <g transform="translate(636, 700)">
     <rect width="498" height="36" rx="9" fill="#FF7AC6" fill-opacity="0.06" stroke="#FF7AC6" stroke-opacity="0.22"/>
     <rect x="8" y="7" width="66" height="22" rx="6" fill="#FF7AC6" fill-opacity="0.18"/>
-    <text class="mono" x="41" y="22" text-anchor="middle" font-size="11.5" font-weight="700" fill="#FF9ED0">6d5329c</text>
+    <text class="mono" x="41" y="22" text-anchor="middle" font-size="11.5" font-weight="700" fill="#FF9ED0">0c04408</text>
     <text class="mono" x="84" y="16" font-size="11.5" font-weight="700" fill="#C084FC">sayyeone</text>
-    <text class="sans" x="488" y="16" text-anchor="end" font-size="11" fill="#A67BA8">2026-12-03 19:02 WIB</text>
-    <text class="sans" x="84" y="31" font-size="12" fill="#F8E7F2">feat: add Software Engineer, Full-Stack Developer...</text>
+    <text class="sans" x="488" y="16" text-anchor="end" font-size="11" fill="#A67BA8">2026-12-03 19:05 WIB</text>
+    <text class="sans" x="84" y="31" font-size="12" fill="#F8E7F2">style: use kawaii 3D clay pill badges from widget...</text>
   </g>
   <g transform="translate(636, 744)">
     <rect width="498" height="36" rx="9" fill="#FF7AC6" fill-opacity="0.06" stroke="#FF7AC6" stroke-opacity="0.22"/>
     <rect x="8" y="7" width="66" height="22" rx="6" fill="#FF7AC6" fill-opacity="0.18"/>
-    <text class="mono" x="41" y="22" text-anchor="middle" font-size="11.5" font-weight="700" fill="#FF9ED0">76067e3</text>
+    <text class="mono" x="41" y="22" text-anchor="middle" font-size="11.5" font-weight="700" fill="#FF9ED0">7d02363</text>
     <text class="mono" x="84" y="16" font-size="11.5" font-weight="700" fill="#C084FC">sayyeone</text>
-    <text class="sans" x="488" y="16" text-anchor="end" font-size="11" fill="#A67BA8">2026-12-03 19:02 WIB</text>
+    <text class="sans" x="488" y="16" text-anchor="end" font-size="11" fill="#A67BA8">2026-12-03 19:03 WIB</text>
     <text class="sans" x="84" y="31" font-size="12" fill="#F8E7F2">chore: update real GitHub commit stats</text>
   </g>
   </g>
