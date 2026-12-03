@@ -135,14 +135,14 @@
     <!-- Title & Subtitle -->
     <g transform="translate(800, 146)" text-anchor="middle">
       <!-- Chat bubble icon -->
-      <g transform="translate(-395, -52)">
+      <g transform="translate(-468, -54)">
         <ellipse cx="26" cy="22" rx="26" ry="20" fill="#FFE6F3" stroke="#FF7AC6" stroke-width="2"/>
         <path d="M10 36 L4 48 L22 40 Z" fill="#FFE6F3"/>
         <circle cx="16" cy="22" r="3" fill="#9D1760"/>
         <circle cx="26" cy="22" r="3" fill="#9D1760"/>
         <circle cx="36" cy="22" r="3" fill="#9D1760"/>
       </g>
-      <text class="sans" x="28" y="-12" font-size="56" font-weight="800" letter-spacing="3" fill="#FFF0F8" filter="url(#glow)">CONNECT &amp; COLLABORATE</text>
+      <text class="sans" x="34" y="-12" font-size="52" font-weight="800" letter-spacing="2.5" fill="#FFF0F8" filter="url(#glow)">CONNECT &amp; COLLABORATE</text>
       <text class="mono" x="0" y="34" font-size="22" fill="#EBD0E6">Let's build something awesome together!  |  Open for opportunities</text>
     </g>
 
@@ -241,7 +241,7 @@
         <path d="M22 2 C12 8 8 18 8 28 L16 28 L22 34 L22 26 C30 22 34 12 34 2 Z"/>
         <circle cx="22" cy="15" r="3.5" fill="#180820"/>
       </g>
-      <text class="sans" x="80" y="68" font-size="26" font-weight="800" letter-spacing="0.5" fill="#FFFFFF">SOCIALS &amp; PORTFOLIO</text>
+      <text class="sans" x="76" y="68" font-size="24" font-weight="800" letter-spacing="0.5" fill="#FFFFFF">SOCIALS &amp; PORTFOLIO</text>
       <line x1="34" y1="90" x2="390" y2="90" stroke="#C084FC" stroke-opacity="0.22"/>
 
       <!-- Portfolio Block -->
