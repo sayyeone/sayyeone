@@ -59,22 +59,22 @@ I enjoy crafting clean, high-performance web interfaces while exploring intellig
 **Frontend & Web Development**
 <p>
   <img src="https://api.gitlytics.dev/api/logos/react.svg?variant=clay&shape=squircle&theme=gitlytics-light&v=2" alt="React" />
-  <img src="https://api.gitlytics.dev/api/logos/nextjs.svg?variant=clay&shape=squircle&theme=gitlytics-light&v=2" alt="Next.js" />
+  <img src="https://api.gitlytics.dev/api/logos/nextdotjs.svg?variant=clay&shape=squircle&theme=gitlytics-light&v=2" alt="Next.js" />
   <img src="https://api.gitlytics.dev/api/logos/typescript.svg?variant=clay&shape=squircle&theme=gitlytics-light&v=2" alt="TypeScript" />
   <img src="https://api.gitlytics.dev/api/logos/javascript.svg?variant=clay&shape=squircle&theme=gitlytics-light&v=2" alt="JavaScript" />
   <img src="https://api.gitlytics.dev/api/logos/tailwindcss.svg?variant=clay&shape=squircle&theme=gitlytics-light&v=2" alt="Tailwind CSS" />
   <img src="https://api.gitlytics.dev/api/logos/laravel.svg?variant=clay&shape=squircle&theme=gitlytics-light&v=2" alt="Laravel" />
+  <img src="https://api.gitlytics.dev/api/logos/php.svg?variant=clay&shape=squircle&theme=gitlytics-light&v=2" alt="PHP" />
+  <img src="https://api.gitlytics.dev/api/logos/figma.svg?variant=clay&shape=squircle&theme=gitlytics-light&v=2" alt="Figma" />
+  <img src="https://api.gitlytics.dev/api/logos/vercel.svg?variant=clay&shape=squircle&theme=gitlytics-light&v=2" alt="Vercel" />
+  <img src="https://api.gitlytics.dev/api/logos/git.svg?variant=clay&shape=squircle&theme=gitlytics-light&v=2" alt="Git" />
 </p>
 
-**AI Research & Languages**
+**AI Research & Computing**
 <p>
   <img src="https://api.gitlytics.dev/api/logos/python.svg?variant=clay&shape=squircle&theme=gitlytics-light&v=2" alt="Python" />
   <img src="https://api.gitlytics.dev/api/logos/jupyter.svg?variant=clay&shape=squircle&theme=gitlytics-light&v=2" alt="Jupyter" />
   <img src="https://api.gitlytics.dev/api/logos/cplusplus.svg?variant=clay&shape=squircle&theme=gitlytics-light&v=2" alt="C++" />
-  <img src="https://api.gitlytics.dev/api/logos/php.svg?variant=clay&shape=squircle&theme=gitlytics-light&v=2" alt="PHP" />
-  <img src="https://api.gitlytics.dev/api/logos/vercel.svg?variant=clay&shape=squircle&theme=gitlytics-light&v=2" alt="Vercel" />
-  <img src="https://api.gitlytics.dev/api/logos/git.svg?variant=clay&shape=squircle&theme=gitlytics-light&v=2" alt="Git" />
-  <img src="https://api.gitlytics.dev/api/logos/figma.svg?variant=clay&shape=squircle&theme=gitlytics-light&v=2" alt="Figma" />
 </p>
 
 ---
