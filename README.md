@@ -28,14 +28,19 @@
 
 ## 🌸 About Me
 
-Hi! I'm **Adisty Fatika Ardani** (`@sayyeone`), a **Frontend Engineer**, **Web Developer**, and **AI Researcher** based in **Indonesia** (currently studying at **Telkom University**).
+Hi! I'm **Adisty Fatika Ardani** (`@sayyeone`), an **Informatics Student** at **Telkom University, Indonesia**.
 
-I enjoy crafting clean, high-performance web interfaces while exploring intelligent systems and applied AI research.
+I'm passionate about building practical software, exploring how systems work behind the scenes, and turning ideas into functional applications. My interests revolve around **Software Engineering**, **Full-Stack Development**, **Cloud Computing**, and **Artificial Intelligence**.
 
-- 💻 **Roles:** Frontend Engineer • Web Developer • AI Researcher
+I enjoy learning by building, experimenting with new technologies, and solving problems through code.
+
+- 💻 **Interests:** Software Engineering • Frontend & Backend Development • Cloud Computing • AI & Machine Learning
+- 🎓 **Education:** Informatics - Telkom University
 - 📍 **Location:** Indonesia
-- 🌐 **Portfolio:** [adistyfatika.my.id](https://adistyfatika.my.id)
+- 🌐 **Portfolio:** [adistyfatika.my.id](https://adistyfatika.my.id/)
 - 📬 **Email:** [iamadistyfa002@gmail.com](mailto:iamadistyfa002@gmail.com)
+
+*Always curious, always building, always learning.* ♡
 
 <p align="center">
   <a href="https://adistyfatika.my.id" target="_blank">
