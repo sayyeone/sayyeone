@@ -329,21 +329,41 @@
     <text class="sans" x="70" y="218" font-size="94" font-weight="800" letter-spacing="2" fill="url(#nameFill)" filter="url(#glowSm)">ADISTY FATIKA</text>
     <text class="sans" x="70" y="218" font-size="94" font-weight="800" letter-spacing="2" fill="url(#gShine)">ADISTY FATIKA</text>
 
-    <!-- Animated Cycling Role Typing Effect -->
+    <!-- Animated Auto-Typing Cycling Role -->
+    <!-- 1. FRONTEND ENGINEER (0s - 4s) -->
     <g opacity="0">
-      <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.02;0.31;0.3333;1" dur="9s" repeatCount="indefinite"/>
-      <text class="mono" x="72" y="284" font-size="34" font-weight="700" letter-spacing="5" fill="#FF9ED0">FRONTEND ENGINEER</text>
-      <rect class="blink" x="518" y="254" width="5" height="34" rx="2" fill="#FF7AC6" filter="url(#glowSm)"/>
+      <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.01;0.31;0.3333;1" dur="12s" repeatCount="indefinite"/>
+      <clipPath id="typeRole1"><rect x="72" y="246" width="0" height="48">
+        <animate attributeName="width" values="0;0;452;452" keyTimes="0;0.02;0.16;1" dur="12s" repeatCount="indefinite"/>
+      </rect></clipPath>
+      <text class="mono" x="72" y="284" font-size="34" font-weight="700" letter-spacing="5" fill="#FF9ED0" clip-path="url(#typeRole1)">FRONTEND ENGINEER</text>
+      <rect class="blink" x="72" y="254" width="5" height="34" rx="2" fill="#FF7AC6" filter="url(#glowSm)">
+        <animate attributeName="x" values="72;72;524;524" keyTimes="0;0.02;0.16;1" dur="12s" repeatCount="indefinite"/>
+      </rect>
     </g>
+
+    <!-- 2. WEB DEVELOPER (4s - 8s) -->
     <g opacity="0">
-      <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.3333;0.355;0.645;0.6667;1" dur="9s" repeatCount="indefinite"/>
-      <text class="mono" x="72" y="284" font-size="34" font-weight="700" letter-spacing="5" fill="#FF9ED0">WEB DEVELOPER</text>
-      <rect class="blink" x="415" y="254" width="5" height="34" rx="2" fill="#FF7AC6" filter="url(#glowSm)"/>
+      <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.3333;0.3433;0.645;0.6667;1" dur="12s" repeatCount="indefinite"/>
+      <clipPath id="typeRole2"><rect x="72" y="246" width="0" height="48">
+        <animate attributeName="width" values="0;0;348;348" keyTimes="0;0.3533;0.4933;1" dur="12s" repeatCount="indefinite"/>
+      </rect></clipPath>
+      <text class="mono" x="72" y="284" font-size="34" font-weight="700" letter-spacing="5" fill="#FF9ED0" clip-path="url(#typeRole2)">WEB DEVELOPER</text>
+      <rect class="blink" x="72" y="254" width="5" height="34" rx="2" fill="#FF7AC6" filter="url(#glowSm)">
+        <animate attributeName="x" values="72;72;420;420" keyTimes="0;0.3533;0.4933;1" dur="12s" repeatCount="indefinite"/>
+      </rect>
     </g>
+
+    <!-- 3. AI RESEARCHER (8s - 12s) -->
     <g opacity="0">
-      <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.6667;0.69;0.98;1" dur="9s" repeatCount="indefinite"/>
-      <text class="mono" x="72" y="284" font-size="34" font-weight="700" letter-spacing="5" fill="#C084FC">AI RESEARCHER</text>
-      <rect class="blink" x="415" y="254" width="5" height="34" rx="2" fill="#C084FC" filter="url(#glowSm)"/>
+      <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.6667;0.6767;0.98;1" dur="12s" repeatCount="indefinite"/>
+      <clipPath id="typeRole3"><rect x="72" y="246" width="0" height="48">
+        <animate attributeName="width" values="0;0;348;348" keyTimes="0;0.6867;0.8267;1" dur="12s" repeatCount="indefinite"/>
+      </rect></clipPath>
+      <text class="mono" x="72" y="284" font-size="34" font-weight="700" letter-spacing="5" fill="#C084FC" clip-path="url(#typeRole3)">AI RESEARCHER</text>
+      <rect class="blink" x="72" y="254" width="5" height="34" rx="2" fill="#C084FC" filter="url(#glowSm)">
+        <animate attributeName="x" values="72;72;420;420" keyTimes="0;0.6867;0.8267;1" dur="12s" repeatCount="indefinite"/>
+      </rect>
     </g>
 
     <!-- Glowing rule -->
