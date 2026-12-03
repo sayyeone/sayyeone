@@ -97,17 +97,20 @@
     <path d="M0 540 Q140 440 280 510 T620 555 L0 630 Z" fill="#0E0516" opacity="0.75"/>
 
     <!-- Top-right Sakura Branch -->
-    <g opacity="0.92">
-      <path d="M1610 25 Q1480 85 1350 40" fill="none" stroke="#240B1D" stroke-width="7.5" stroke-linecap="round"/>
-      <path d="M1510 55 Q1445 125 1390 140 M1440 62 Q1405 18 1365 8" fill="none" stroke="#240B1D" stroke-width="4" stroke-linecap="round"/>
-      <use xlink:href="#sakura5b" transform="translate(1555,48) scale(1.0) rotate(12)"/>
-      <use xlink:href="#sakura5" transform="translate(1512,64) scale(1.15) rotate(32)"/>
-      <use xlink:href="#sakura5b" transform="translate(1465,52) scale(0.95) rotate(8)"/>
-      <use xlink:href="#sakura5" transform="translate(1418,46) scale(1.0) rotate(45)"/>
-      <use xlink:href="#sakura5b" transform="translate(1370,42) scale(0.8) rotate(22)"/>
-      <use xlink:href="#sakura5" transform="translate(1442,108) scale(0.9) rotate(16)"/>
-      <use xlink:href="#sakura5b" transform="translate(1398,132) scale(0.75) rotate(40)"/>
-      <use xlink:href="#sakura5" transform="translate(1382,16) scale(0.75) rotate(28)"/>
+    <g transform="translate(400, 0)">
+      <path d="M1200 10 C1130 45, 1080 95, 1015 155 C985 180, 960 205, 930 230" fill="none" stroke="#31162C" stroke-width="7" stroke-linecap="round"/>
+      <path d="M1110 70 C1070 65, 1035 75, 995 95" fill="none" stroke="#31162C" stroke-width="4" stroke-linecap="round"/>
+      <path d="M1055 120 C1050 155, 1040 185, 1020 215" fill="none" stroke="#31162C" stroke-width="3.5" stroke-linecap="round"/>
+      <use xlink:href="#sakura5" transform="translate(1155, 35) scale(1.1)"/>
+      <use xlink:href="#sakura5" transform="translate(1115, 65) scale(0.95)"/>
+      <use xlink:href="#sakura5" transform="translate(1075, 45) scale(0.75)"/>
+      <use xlink:href="#sakura5" transform="translate(1045, 95) scale(1.05)"/>
+      <use xlink:href="#sakura5" transform="translate(998, 92) scale(0.8)"/>
+      <use xlink:href="#sakura5" transform="translate(1015, 145) scale(0.9)"/>
+      <use xlink:href="#sakura5" transform="translate(1035, 185) scale(0.75)"/>
+      <use xlink:href="#sakura5" transform="translate(965, 195) scale(0.85)"/>
+      <use xlink:href="#sakura5" transform="translate(932, 228) scale(0.65)"/>
+      <use xlink:href="#sakura5" transform="translate(1170, 95) scale(0.85)"/>
     </g>
 
     <!-- Drifting petals -->
