@@ -97,15 +97,7 @@
     <rect width="1600" height="960" fill="url(#bg)"/>
     <rect width="1600" height="960" fill="url(#dots)"/>
 
-    <!-- Moon & Mountains -->
-    <circle cx="115" cy="195" r="120" fill="url(#moonGlow)"/>
-    <circle cx="115" cy="195" r="46" fill="url(#moonBody)" opacity="0.82"/>
-    <g clip-path="url(#moonClip)" filter="url(#mariaBlur)" opacity="0.45">
-      <path d="M82 180 Q100 168 112 182 Q122 192 106 202 Q90 206 82 180 Z" fill="#9D1760"/>
-      <path d="M120 168 Q144 172 150 192 Q138 205 122 195 Z" fill="#831843"/>
-      <ellipse cx="122" cy="218" rx="18" ry="10" fill="#9D1760"/>
-    </g>
-    <circle cx="115" cy="195" r="45.5" fill="none" stroke="#FFF0F8" stroke-opacity="0.3" stroke-width="1"/>
+    <!-- Mountains -->
     <path d="M0 540 Q140 440 280 510 T620 555 L0 630 Z" fill="#0E0516" opacity="0.75"/>
 
     <!-- Top-right Sakura Branch -->
