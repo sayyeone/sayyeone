@@ -58,21 +58,12 @@ I enjoy crafting clean, high-performance web interfaces while exploring intellig
 
 **Frontend & Web Development**
 <p>
-  <img src="https://api.gitlytics.dev/api/badge/static.svg?label=Frontend&message=React&color=cyan&variant=clay&shape=pill&theme=gitlytics-dark" alt="React" />
-  <img src="https://api.gitlytics.dev/api/badge/static.svg?label=Framework&message=Next.js&color=purple&variant=clay&shape=pill&theme=gitlytics-dark" alt="Next.js" />
-  <img src="https://api.gitlytics.dev/api/badge/static.svg?label=Lang&message=TypeScript&color=blue&variant=clay&shape=pill&theme=gitlytics-dark" alt="TypeScript" />
-  <img src="https://api.gitlytics.dev/api/badge/static.svg?label=Lang&message=JavaScript&color=amber&variant=clay&shape=pill&theme=gitlytics-dark" alt="JavaScript" />
-  <img src="https://api.gitlytics.dev/api/badge/static.svg?label=Styling&message=Tailwind%20CSS&color=pink&variant=clay&shape=pill&theme=gitlytics-dark" alt="Tailwind CSS" />
-  <img src="https://api.gitlytics.dev/api/badge/static.svg?label=Backend&message=Laravel&color=rose&variant=clay&shape=pill&theme=gitlytics-dark" alt="Laravel" />
+  <img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,tailwind,laravel&theme=dark" alt="Frontend & Web Tech Stack" />
 </p>
 
 **AI Research & Languages**
 <p>
-  <img src="https://api.gitlytics.dev/api/badge/static.svg?label=AI&message=Python&color=blue&variant=clay&shape=pill&theme=gitlytics-dark" alt="Python" />
-  <img src="https://api.gitlytics.dev/api/badge/static.svg?label=Notebook&message=Jupyter&color=orange&variant=clay&shape=pill&theme=gitlytics-dark" alt="Jupyter" />
-  <img src="https://api.gitlytics.dev/api/badge/static.svg?label=Systems&message=C%2B%2B&color=purple&variant=clay&shape=pill&theme=gitlytics-dark" alt="C++" />
-  <img src="https://api.gitlytics.dev/api/badge/static.svg?label=Web&message=PHP&color=indigo&variant=clay&shape=pill&theme=gitlytics-dark" alt="PHP" />
-  <img src="https://api.gitlytics.dev/api/badge/static.svg?label=Deploy&message=Vercel&color=pink&variant=clay&shape=pill&theme=gitlytics-dark" alt="Vercel" />
+  <img src="https://skillicons.dev/icons?i=py,cpp,php,vercel,git,figma&theme=dark" alt="AI Research & Languages Tech Stack" />
 </p>
 
 ---
