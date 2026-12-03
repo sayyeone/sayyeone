@@ -39,16 +39,16 @@ I enjoy crafting clean, high-performance web interfaces while exploring intellig
 
 <p align="center">
   <a href="https://adistyfatika.my.id" target="_blank">
-    <img src="https://img.shields.io/badge/PORTFOLIO-adistyfatika.my.id-ff7ac6?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" />
+    <img src="https://api.gitlytics.dev/api/badge/static.svg?label=Portfolio&message=adistyfatika.my.id&color=pink&variant=clay&shape=pill&theme=gitlytics-dark" alt="Portfolio" />
   </a>
   <a href="mailto:iamadistyfa002@gmail.com">
-    <img src="https://img.shields.io/badge/EMAIL-iamadistyfa002%40gmail.com-e11d84?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+    <img src="https://api.gitlytics.dev/api/badge/static.svg?label=Email&message=iamadistyfa002%40gmail.com&color=rose&variant=clay&shape=pill&theme=gitlytics-dark" alt="Email" />
   </a>
   <a href="https://www.linkedin.com/search/results/all/?keywords=Adisty%20Fatika%20Ardani" target="_blank">
-    <img src="https://img.shields.io/badge/LINKEDIN-Adisty%20Fatika%20Ardani-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    <img src="https://api.gitlytics.dev/api/badge/static.svg?label=LinkedIn&message=Adisty%20Fatika%20Ardani&color=blue&variant=clay&shape=pill&theme=gitlytics-dark" alt="LinkedIn" />
   </a>
   <a href="https://github.com/sayyeone?tab=repositories" target="_blank">
-    <img src="https://img.shields.io/badge/GITHUB-%40sayyeone-c084fc?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+    <img src="https://api.gitlytics.dev/api/badge/static.svg?label=GitHub&message=%40sayyeone&color=purple&variant=clay&shape=pill&theme=gitlytics-dark" alt="GitHub" />
   </a>
 </p>
 
@@ -58,21 +58,21 @@ I enjoy crafting clean, high-performance web interfaces while exploring intellig
 
 **Frontend & Web Development**
 <p>
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
-  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" alt="Tailwind CSS" />
-  <img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" alt="Laravel" />
+  <img src="https://api.gitlytics.dev/api/badge/static.svg?label=Frontend&message=React&color=cyan&variant=clay&shape=pill&theme=gitlytics-dark" alt="React" />
+  <img src="https://api.gitlytics.dev/api/badge/static.svg?label=Framework&message=Next.js&color=purple&variant=clay&shape=pill&theme=gitlytics-dark" alt="Next.js" />
+  <img src="https://api.gitlytics.dev/api/badge/static.svg?label=Lang&message=TypeScript&color=blue&variant=clay&shape=pill&theme=gitlytics-dark" alt="TypeScript" />
+  <img src="https://api.gitlytics.dev/api/badge/static.svg?label=Lang&message=JavaScript&color=amber&variant=clay&shape=pill&theme=gitlytics-dark" alt="JavaScript" />
+  <img src="https://api.gitlytics.dev/api/badge/static.svg?label=Styling&message=Tailwind%20CSS&color=pink&variant=clay&shape=pill&theme=gitlytics-dark" alt="Tailwind CSS" />
+  <img src="https://api.gitlytics.dev/api/badge/static.svg?label=Backend&message=Laravel&color=rose&variant=clay&shape=pill&theme=gitlytics-dark" alt="Laravel" />
 </p>
 
 **AI Research & Languages**
 <p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter" />
-  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
-  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP" />
-  <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel" />
+  <img src="https://api.gitlytics.dev/api/badge/static.svg?label=AI&message=Python&color=blue&variant=clay&shape=pill&theme=gitlytics-dark" alt="Python" />
+  <img src="https://api.gitlytics.dev/api/badge/static.svg?label=Notebook&message=Jupyter&color=orange&variant=clay&shape=pill&theme=gitlytics-dark" alt="Jupyter" />
+  <img src="https://api.gitlytics.dev/api/badge/static.svg?label=Systems&message=C%2B%2B&color=purple&variant=clay&shape=pill&theme=gitlytics-dark" alt="C++" />
+  <img src="https://api.gitlytics.dev/api/badge/static.svg?label=Web&message=PHP&color=indigo&variant=clay&shape=pill&theme=gitlytics-dark" alt="PHP" />
+  <img src="https://api.gitlytics.dev/api/badge/static.svg?label=Deploy&message=Vercel&color=pink&variant=clay&shape=pill&theme=gitlytics-dark" alt="Vercel" />
 </p>
 
 ---
@@ -82,21 +82,21 @@ I enjoy crafting clean, high-performance web interfaces while exploring intellig
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>🌐 <a href="https://github.com/sayyeone/dollyverse-landing">dollyverse-landing</a> &amp; <a href="https://github.com/sayyeone/dollyverse-cms">dollyverse-cms</a></h3>
+      <h3>🌸 <a href="https://github.com/sayyeone/dollyverse-landing">dollyverse-landing</a> &amp; <a href="https://github.com/sayyeone/dollyverse-cms">dollyverse-cms</a></h3>
       <p>Landing page and CMS web platform for KUB Dollyverse, showcasing products, services, training pages, and responsive modern UI components.</p>
       <p>
-        <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
-        <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
-        <img src="https://img.shields.io/badge/Tailwind-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white" />
+        <img src="https://api.gitlytics.dev/api/badge/static.svg?label=Stack&message=JavaScript&color=amber&variant=clay&shape=pill&theme=gitlytics-dark" alt="JavaScript" />
+        <img src="https://api.gitlytics.dev/api/badge/static.svg?label=UI&message=React&color=cyan&variant=clay&shape=pill&theme=gitlytics-dark" alt="React" />
+        <img src="https://api.gitlytics.dev/api/badge/static.svg?label=CSS&message=Tailwind&color=pink&variant=clay&shape=pill&theme=gitlytics-dark" alt="Tailwind" />
       </p>
     </td>
     <td width="50%" valign="top">
-      <h3>🧠 <a href="https://github.com/sayyeone/WasteRoute">WasteRoute</a> &amp; <a href="https://github.com/sayyeone/modul-praktikum-strukdat-if">Data Structures</a></h3>
+      <h3>🎀 <a href="https://github.com/sayyeone/WasteRoute">WasteRoute</a> &amp; <a href="https://github.com/sayyeone/modul-praktikum-strukdat-if">Data Structures</a></h3>
       <p>AI &amp; algorithmic research projects including intelligent waste routing in Jupyter Notebook and C++ data structures practical modules.</p>
       <p>
-        <img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white" />
-        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-        <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white" />
+        <img src="https://api.gitlytics.dev/api/badge/static.svg?label=ML&message=Jupyter&color=orange&variant=clay&shape=pill&theme=gitlytics-dark" alt="Jupyter" />
+        <img src="https://api.gitlytics.dev/api/badge/static.svg?label=AI&message=Python&color=blue&variant=clay&shape=pill&theme=gitlytics-dark" alt="Python" />
+        <img src="https://api.gitlytics.dev/api/badge/static.svg?label=Algo&message=C%2B%2B&color=purple&variant=clay&shape=pill&theme=gitlytics-dark" alt="C++" />
       </p>
     </td>
   </tr>
