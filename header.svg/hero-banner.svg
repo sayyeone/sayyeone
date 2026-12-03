@@ -110,25 +110,20 @@
 
     <!-- 5-petal Sakura Blossom -->
     <g id="sakura5">
-      <g fill="#FFB8DF">
-        <path d="M0 -2 C-5 -11 -4 -17 0 -19 C4 -17 5 -11 0 -2 Z"/>
-        <path d="M0 -2 C-5 -11 -4 -17 0 -19 C4 -17 5 -11 0 -2 Z" transform="rotate(72)"/>
-        <path d="M0 -2 C-5 -11 -4 -17 0 -19 C4 -17 5 -11 0 -2 Z" transform="rotate(144)"/>
-        <path d="M0 -2 C-5 -11 -4 -17 0 -19 C4 -17 5 -11 0 -2 Z" transform="rotate(216)"/>
-        <path d="M0 -2 C-5 -11 -4 -17 0 -19 C4 -17 5 -11 0 -2 Z" transform="rotate(288)"/>
-      </g>
-      <circle cx="0" cy="0" r="3.2" fill="#FFF0F7"/>
-      <circle cx="0" cy="0" r="1.4" fill="#E11D84"/>
+      <path d="M0,0 C-4,-10 -12,-14 -6,-22 C-2,-26 0,-21 0,-21 C0,-21 2,-26 6,-22 C12,-14 4,-10 0,0 Z" fill="#F9A8D4"/>
+      <path d="M0,0 C-4,-10 -12,-14 -6,-22 C-2,-26 0,-21 0,-21 C0,-21 2,-26 6,-22 C12,-14 4,-10 0,0 Z" fill="#F472B6" transform="rotate(72)"/>
+      <path d="M0,0 C-4,-10 -12,-14 -6,-22 C-2,-26 0,-21 0,-21 C0,-21 2,-26 6,-22 C12,-14 4,-10 0,0 Z" fill="#FBCFE8" transform="rotate(144)"/>
+      <path d="M0,0 C-4,-10 -12,-14 -6,-22 C-2,-26 0,-21 0,-21 C0,-21 2,-26 6,-22 C12,-14 4,-10 0,0 Z" fill="#EC4899" transform="rotate(216)"/>
+      <path d="M0,0 C-4,-10 -12,-14 -6,-22 C-2,-26 0,-21 0,-21 C0,-21 2,-26 6,-22 C12,-14 4,-10 0,0 Z" fill="#F472B6" transform="rotate(288)"/>
+      <circle cx="0" cy="0" r="3" fill="#831843"/>
     </g>
     <g id="sakura5b">
-      <g fill="#FF6BB5">
-        <path d="M0 -2 C-5 -11 -4 -17 0 -19 C4 -17 5 -11 0 -2 Z"/>
-        <path d="M0 -2 C-5 -11 -4 -17 0 -19 C4 -17 5 -11 0 -2 Z" transform="rotate(72)"/>
-        <path d="M0 -2 C-5 -11 -4 -17 0 -19 C4 -17 5 -11 0 -2 Z" transform="rotate(144)"/>
-        <path d="M0 -2 C-5 -11 -4 -17 0 -19 C4 -17 5 -11 0 -2 Z" transform="rotate(216)"/>
-        <path d="M0 -2 C-5 -11 -4 -17 0 -19 C4 -17 5 -11 0 -2 Z" transform="rotate(288)"/>
-      </g>
-      <circle cx="0" cy="0" r="2.8" fill="#FFD6EB"/>
+      <path d="M0,0 C-4,-10 -12,-14 -6,-22 C-2,-26 0,-21 0,-21 C0,-21 2,-26 6,-22 C12,-14 4,-10 0,0 Z" fill="#F472B6"/>
+      <path d="M0,0 C-4,-10 -12,-14 -6,-22 C-2,-26 0,-21 0,-21 C0,-21 2,-26 6,-22 C12,-14 4,-10 0,0 Z" fill="#EC4899" transform="rotate(72)"/>
+      <path d="M0,0 C-4,-10 -12,-14 -6,-22 C-2,-26 0,-21 0,-21 C0,-21 2,-26 6,-22 C12,-14 4,-10 0,0 Z" fill="#F9A8D4" transform="rotate(144)"/>
+      <path d="M0,0 C-4,-10 -12,-14 -6,-22 C-2,-26 0,-21 0,-21 C0,-21 2,-26 6,-22 C12,-14 4,-10 0,0 Z" fill="#FBCFE8" transform="rotate(216)"/>
+      <path d="M0,0 C-4,-10 -12,-14 -6,-22 C-2,-26 0,-21 0,-21 C0,-21 2,-26 6,-22 C12,-14 4,-10 0,0 Z" fill="#EC4899" transform="rotate(288)"/>
+      <circle cx="0" cy="0" r="3" fill="#831843"/>
     </g>
 
     <!-- Reusable Marquee Rows -->
