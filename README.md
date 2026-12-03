@@ -39,16 +39,16 @@ I enjoy crafting clean, high-performance web interfaces while exploring intellig
 
 <p align="center">
   <a href="https://adistyfatika.my.id" target="_blank">
-    <img src="https://api.gitlytics.dev/api/badge/static.svg?label=Portfolio&message=adistyfatika.my.id&color=pink&variant=clay&shape=pill&theme=synthwave-84" alt="Portfolio" />
+    <img src="https://api.gitlytics.dev/api/badge/static.svg?label=Portfolio&message=adistyfatika.my.id&color=pink&variant=clay&shape=pill&theme=gitlytics-dark" alt="Portfolio" />
   </a>
   <a href="mailto:iamadistyfa002@gmail.com">
-    <img src="https://api.gitlytics.dev/api/badge/static.svg?label=Email&message=iamadistyfa002%40gmail.com&color=rose&variant=clay&shape=pill&theme=synthwave-84" alt="Email" />
+    <img src="https://api.gitlytics.dev/api/badge/static.svg?label=Email&message=iamadistyfa002%40gmail.com&color=rose&variant=clay&shape=pill&theme=gitlytics-dark" alt="Email" />
   </a>
   <a href="https://www.linkedin.com/search/results/all/?keywords=Adisty%20Fatika%20Ardani" target="_blank">
-    <img src="https://api.gitlytics.dev/api/badge/static.svg?label=LinkedIn&message=Adisty%20Fatika%20Ardani&color=blue&variant=clay&shape=pill&theme=synthwave-84" alt="LinkedIn" />
+    <img src="https://api.gitlytics.dev/api/badge/static.svg?label=LinkedIn&message=Adisty%20Fatika%20Ardani&color=blue&variant=clay&shape=pill&theme=gitlytics-dark" alt="LinkedIn" />
   </a>
   <a href="https://github.com/sayyeone?tab=repositories" target="_blank">
-    <img src="https://api.gitlytics.dev/api/badge/static.svg?label=GitHub&message=%40sayyeone&color=purple&variant=clay&shape=pill&theme=synthwave-84" alt="GitHub" />
+    <img src="https://api.gitlytics.dev/api/badge/static.svg?label=GitHub&message=%40sayyeone&color=purple&variant=clay&shape=pill&theme=gitlytics-dark" alt="GitHub" />
   </a>
 </p>
 
@@ -58,23 +58,23 @@ I enjoy crafting clean, high-performance web interfaces while exploring intellig
 
 **Frontend & Web Development**
 <p>
-  <img src="https://api.gitlytics.dev/api/logos/react.svg?variant=clay&shape=squircle&theme=synthwave-84&v=2" alt="React" />
-  <img src="https://api.gitlytics.dev/api/logos/nextdotjs.svg?variant=clay&shape=squircle&theme=synthwave-84&v=2" alt="Next.js" />
-  <img src="https://api.gitlytics.dev/api/logos/typescript.svg?variant=clay&shape=squircle&theme=synthwave-84&v=2" alt="TypeScript" />
-  <img src="https://api.gitlytics.dev/api/logos/javascript.svg?variant=clay&shape=squircle&theme=synthwave-84&v=2" alt="JavaScript" />
-  <img src="https://api.gitlytics.dev/api/logos/tailwindcss.svg?variant=clay&shape=squircle&theme=synthwave-84&v=2" alt="Tailwind CSS" />
-  <img src="https://api.gitlytics.dev/api/logos/laravel.svg?variant=clay&shape=squircle&theme=synthwave-84&v=2" alt="Laravel" />
-  <img src="https://api.gitlytics.dev/api/logos/php.svg?variant=clay&shape=squircle&theme=synthwave-84&v=2" alt="PHP" />
-  <img src="https://api.gitlytics.dev/api/logos/figma.svg?variant=clay&shape=squircle&theme=synthwave-84&v=2" alt="Figma" />
-  <img src="https://api.gitlytics.dev/api/logos/vercel.svg?variant=clay&shape=squircle&theme=synthwave-84&v=2" alt="Vercel" />
-  <img src="https://api.gitlytics.dev/api/logos/git.svg?variant=clay&shape=squircle&theme=synthwave-84&v=2" alt="Git" />
+  <img src="https://api.gitlytics.dev/api/logos/react.svg?variant=clay&shape=squircle&theme=gitlytics-dark&v=2" alt="React" />
+  <img src="https://api.gitlytics.dev/api/logos/nextdotjs.svg?variant=clay&shape=squircle&theme=gitlytics-dark&v=2" alt="Next.js" />
+  <img src="https://api.gitlytics.dev/api/logos/typescript.svg?variant=clay&shape=squircle&theme=gitlytics-dark&v=2" alt="TypeScript" />
+  <img src="https://api.gitlytics.dev/api/logos/javascript.svg?variant=clay&shape=squircle&theme=gitlytics-dark&v=2" alt="JavaScript" />
+  <img src="https://api.gitlytics.dev/api/logos/tailwindcss.svg?variant=clay&shape=squircle&theme=gitlytics-dark&v=2" alt="Tailwind CSS" />
+  <img src="https://api.gitlytics.dev/api/logos/laravel.svg?variant=clay&shape=squircle&theme=gitlytics-dark&v=2" alt="Laravel" />
+  <img src="https://api.gitlytics.dev/api/logos/php.svg?variant=clay&shape=squircle&theme=gitlytics-dark&v=2" alt="PHP" />
+  <img src="https://api.gitlytics.dev/api/logos/figma.svg?variant=clay&shape=squircle&theme=gitlytics-dark&v=2" alt="Figma" />
+  <img src="https://api.gitlytics.dev/api/logos/vercel.svg?variant=clay&shape=squircle&theme=gitlytics-dark&v=2" alt="Vercel" />
+  <img src="https://api.gitlytics.dev/api/logos/git.svg?variant=clay&shape=squircle&theme=gitlytics-dark&v=2" alt="Git" />
 </p>
 
 **AI Research & Computing**
 <p>
-  <img src="https://api.gitlytics.dev/api/logos/python.svg?variant=clay&shape=squircle&theme=synthwave-84&v=2" alt="Python" />
-  <img src="https://api.gitlytics.dev/api/logos/jupyter.svg?variant=clay&shape=squircle&theme=synthwave-84&v=2" alt="Jupyter" />
-  <img src="https://api.gitlytics.dev/api/logos/cplusplus.svg?variant=clay&shape=squircle&theme=synthwave-84&v=2" alt="C++" />
+  <img src="https://api.gitlytics.dev/api/logos/python.svg?variant=clay&shape=squircle&theme=gitlytics-dark&v=2" alt="Python" />
+  <img src="https://api.gitlytics.dev/api/logos/jupyter.svg?variant=clay&shape=squircle&theme=gitlytics-dark&v=2" alt="Jupyter" />
+  <img src="https://api.gitlytics.dev/api/logos/cplusplus.svg?variant=clay&shape=squircle&theme=gitlytics-dark&v=2" alt="C++" />
 </p>
 
 ---
@@ -87,18 +87,18 @@ I enjoy crafting clean, high-performance web interfaces while exploring intellig
       <h3>🌸 <a href="https://github.com/sayyeone/dollyverse-landing">dollyverse-landing</a> &amp; <a href="https://github.com/sayyeone/dollyverse-cms">dollyverse-cms</a></h3>
       <p>Landing page and CMS web platform for KUB Dollyverse, showcasing products, services, training pages, and responsive modern UI components.</p>
       <p>
-        <img src="https://api.gitlytics.dev/api/badge/static.svg?label=Stack&message=JavaScript&color=amber&variant=clay&shape=pill&theme=synthwave-84" alt="JavaScript" />
-        <img src="https://api.gitlytics.dev/api/badge/static.svg?label=UI&message=React&color=cyan&variant=clay&shape=pill&theme=synthwave-84" alt="React" />
-        <img src="https://api.gitlytics.dev/api/badge/static.svg?label=CSS&message=Tailwind&color=pink&variant=clay&shape=pill&theme=synthwave-84" alt="Tailwind" />
+        <img src="https://api.gitlytics.dev/api/badge/static.svg?label=Stack&message=JavaScript&color=pink&variant=clay&shape=pill&theme=gitlytics-dark" alt="JavaScript" />
+        <img src="https://api.gitlytics.dev/api/badge/static.svg?label=UI&message=React&color=cyan&variant=clay&shape=pill&theme=gitlytics-dark" alt="React" />
+        <img src="https://api.gitlytics.dev/api/badge/static.svg?label=CSS&message=Tailwind&color=pink&variant=clay&shape=pill&theme=gitlytics-dark" alt="Tailwind" />
       </p>
     </td>
     <td width="50%" valign="top">
       <h3>🎀 <a href="https://github.com/sayyeone/WasteRoute">WasteRoute</a> &amp; <a href="https://github.com/sayyeone/modul-praktikum-strukdat-if">Data Structures</a></h3>
       <p>AI &amp; algorithmic research projects including intelligent waste routing in Jupyter Notebook and C++ data structures practical modules.</p>
       <p>
-        <img src="https://api.gitlytics.dev/api/badge/static.svg?label=ML&message=Jupyter&color=orange&variant=clay&shape=pill&theme=synthwave-84" alt="Jupyter" />
-        <img src="https://api.gitlytics.dev/api/badge/static.svg?label=AI&message=Python&color=blue&variant=clay&shape=pill&theme=synthwave-84" alt="Python" />
-        <img src="https://api.gitlytics.dev/api/badge/static.svg?label=Algo&message=C%2B%2B&color=purple&variant=clay&shape=pill&theme=synthwave-84" alt="C++" />
+        <img src="https://api.gitlytics.dev/api/badge/static.svg?label=ML&message=Jupyter&color=purple&variant=clay&shape=pill&theme=gitlytics-dark" alt="Jupyter" />
+        <img src="https://api.gitlytics.dev/api/badge/static.svg?label=AI&message=Python&color=blue&variant=clay&shape=pill&theme=gitlytics-dark" alt="Python" />
+        <img src="https://api.gitlytics.dev/api/badge/static.svg?label=Algo&message=C%2B%2B&color=purple&variant=clay&shape=pill&theme=gitlytics-dark" alt="C++" />
       </p>
     </td>
   </tr>
