@@ -1,0 +1,340 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1600" height="620" viewBox="0 0 1600 620" role="img" aria-labelledby="t d">
+  <title id="t">Adisty Fatika — Frontend Engineer, Web Developer &amp; AI Researcher</title>
+  <desc id="d">Animated sakura cyber-night hero banner for Adisty Fatika (@sayyeone), featuring Web Developer, AI Researcher, Frontend Engineer, and tech stack marquee.</desc>
+  <defs>
+    <style>
+      .sans { font-family: 'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif; }
+      .mono { font-family: 'JetBrains Mono', 'SFMono-Regular', Consolas, monospace; }
+      .blink { animation: blink 1.05s steps(1) infinite; }
+      @keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
+      .spin { transform-box: fill-box; transform-origin: center; animation: spin 48s linear infinite; }
+      .spinr { transform-box: fill-box; transform-origin: center; animation: spin 72s linear infinite reverse; }
+      @keyframes spin { to { transform: rotate(360deg); } }
+      .float { animation: float 6s ease-in-out infinite; }
+      @keyframes float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-7px); } }
+      .petal { animation: fall 11s linear infinite; }
+      @keyframes fall {
+        0% { transform: translate(0, -30px) rotate(0deg); opacity: 0; }
+        12% { opacity: 0.85; }
+        85% { opacity: 0.7; }
+        100% { transform: translate(-95px, 650px) rotate(240deg); opacity: 0; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .blink, .spin, .spinr, .float, .petal { animation: none; }
+      }
+    </style>
+
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#09040F"/>
+      <stop offset="0.55" stop-color="#160820"/>
+      <stop offset="1" stop-color="#0B0414"/>
+    </linearGradient>
+
+    <radialGradient id="moonGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#FF6BB5" stop-opacity="0.42"/>
+      <stop offset="0.48" stop-color="#E11D84" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#E11D84" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="leftGlow" cx="25%" cy="35%" r="55%">
+      <stop offset="0" stop-color="#FF5FA2" stop-opacity="0.14"/>
+      <stop offset="1" stop-color="#FF5FA2" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="moonBody" cx="38%" cy="34%" r="68%">
+      <stop offset="0" stop-color="#FFF0F7"/>
+      <stop offset="0.35" stop-color="#FF9ED0"/>
+      <stop offset="0.75" stop-color="#F43F98"/>
+      <stop offset="1" stop-color="#9D1760"/>
+    </radialGradient>
+
+    <linearGradient id="nameFill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#FFD6EB"/>
+    </linearGradient>
+
+    <linearGradient id="gShine" gradientUnits="userSpaceOnUse" x1="-300" y1="0" x2="0" y2="0">
+      <stop offset="0" stop-color="#FF7AC6" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#FFF0F8" stop-opacity="0.95"/>
+      <stop offset="1" stop-color="#FF7AC6" stop-opacity="0"/>
+      <animate attributeName="x1" values="-300;-300;960" keyTimes="0;0.38;1" dur="6.5s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="0;0;1260" keyTimes="0;0.38;1" dur="6.5s" repeatCount="indefinite"/>
+    </linearGradient>
+
+    <linearGradient id="accentRule" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#FF6BB5"/>
+      <stop offset="0.6" stop-color="#C084FC"/>
+      <stop offset="1" stop-color="#FF6BB5" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="gBeam" gradientUnits="userSpaceOnUse" x1="-400" y1="0" x2="0" y2="0">
+      <stop offset="0" stop-color="#FF6BB5" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#FF8AC8"/>
+      <stop offset="1" stop-color="#C084FC" stop-opacity="0"/>
+      <animate attributeName="x1" values="-400;1600" dur="5.5s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="0;2000" dur="5.5s" repeatCount="indefinite"/>
+    </linearGradient>
+
+    <linearGradient id="fadeMask" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#000"/>
+      <stop offset="0.06" stop-color="#FFF"/>
+      <stop offset="0.92" stop-color="#FFF"/>
+      <stop offset="1" stop-color="#000"/>
+    </linearGradient>
+
+    <mask id="chipMask">
+      <rect x="72" y="385" width="905" height="175" fill="url(#fadeMask)"/>
+    </mask>
+
+    <pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.1" fill="#FF8AC8" fill-opacity="0.1"/>
+    </pattern>
+
+    <pattern id="radarGrid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M28 0H0V28" fill="none" stroke="#FF7AC6" stroke-opacity="0.11" stroke-width="1"/>
+    </pattern>
+
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="7" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+
+    <filter id="glowSm" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="3.5" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+
+    <clipPath id="frame"><rect width="1600" height="620" rx="26"/></clipPath>
+
+    <!-- Reusable Marquee Rows -->
+    <g id="row1" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="20" font-weight="600">
+      <g transform="translate(0,0)">
+        <rect width="210" height="46" rx="23" fill="#230E2D" fill-opacity="0.9" stroke="#FF7AC6" stroke-opacity="0.55" stroke-width="1.5"/>
+        <circle cx="26" cy="23" r="5" fill="#FF7AC6"/>
+        <text x="42" y="30" fill="#FFE6F3">Web Developer</text>
+      </g>
+      <g transform="translate(228,0)">
+        <rect width="202" height="46" rx="23" fill="#230E2D" fill-opacity="0.9" stroke="#C084FC" stroke-opacity="0.6" stroke-width="1.5"/>
+        <circle cx="26" cy="23" r="5" fill="#C084FC"/>
+        <text x="42" y="30" fill="#F3E8FF">AI Researcher</text>
+      </g>
+      <g transform="translate(448,0)">
+        <rect width="242" height="46" rx="23" fill="#230E2D" fill-opacity="0.9" stroke="#FF7AC6" stroke-opacity="0.55" stroke-width="1.5"/>
+        <circle cx="26" cy="23" r="5" fill="#FF7AC6"/>
+        <text x="42" y="30" fill="#FFE6F3">Frontend Engineer</text>
+      </g>
+      <g transform="translate(708,0)">
+        <rect width="190" height="46" rx="23" fill="#230E2D" fill-opacity="0.9" stroke="#FB7185" stroke-opacity="0.55" stroke-width="1.5"/>
+        <circle cx="26" cy="23" r="5" fill="#FB7185"/>
+        <text x="42" y="30" fill="#FFE6F3">UI/UX Design</text>
+      </g>
+      <g transform="translate(916,0)">
+        <rect width="124" height="46" rx="23" fill="#230E2D" fill-opacity="0.9" stroke="#38BDF8" stroke-opacity="0.55" stroke-width="1.5"/>
+        <circle cx="26" cy="23" r="5" fill="#38BDF8"/>
+        <text x="42" y="30" fill="#E0F2FE">React</text>
+      </g>
+      <g transform="translate(1058,0)">
+        <rect width="138" height="46" rx="23" fill="#230E2D" fill-opacity="0.9" stroke="#F472B6" stroke-opacity="0.55" stroke-width="1.5"/>
+        <circle cx="26" cy="23" r="5" fill="#F472B6"/>
+        <text x="42" y="30" fill="#FFE6F3">Next.js</text>
+      </g>
+      <g transform="translate(1214,0)">
+        <rect width="172" height="46" rx="23" fill="#230E2D" fill-opacity="0.9" stroke="#60A5FA" stroke-opacity="0.55" stroke-width="1.5"/>
+        <circle cx="26" cy="23" r="5" fill="#60A5FA"/>
+        <text x="42" y="30" fill="#DBEAFE">TypeScript</text>
+      </g>
+    </g>
+
+    <g id="row2" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="20" font-weight="600">
+      <g transform="translate(0,0)">
+        <rect width="188" height="46" rx="23" fill="#1D0B26" fill-opacity="0.9" stroke="#38BDF8" stroke-opacity="0.5" stroke-width="1.5"/>
+        <circle cx="26" cy="23" r="5" fill="#38BDF8"/>
+        <text x="42" y="30" fill="#E0F2FE">Tailwind CSS</text>
+      </g>
+      <g transform="translate(206,0)">
+        <rect width="232" height="46" rx="23" fill="#1D0B26" fill-opacity="0.9" stroke="#FF7AC6" stroke-opacity="0.5" stroke-width="1.5"/>
+        <circle cx="26" cy="23" r="5" fill="#FF7AC6"/>
+        <text x="42" y="30" fill="#FFE6F3">Web Performance</text>
+      </g>
+      <g transform="translate(456,0)">
+        <rect width="212" height="46" rx="23" fill="#1D0B26" fill-opacity="0.9" stroke="#C084FC" stroke-opacity="0.55" stroke-width="1.5"/>
+        <circle cx="26" cy="23" r="5" fill="#C084FC"/>
+        <text x="42" y="30" fill="#F3E8FF">API Integration</text>
+      </g>
+      <g transform="translate(686,0)">
+        <rect width="174" height="46" rx="23" fill="#1D0B26" fill-opacity="0.9" stroke="#FB7185" stroke-opacity="0.5" stroke-width="1.5"/>
+        <circle cx="26" cy="23" r="5" fill="#FB7185"/>
+        <text x="42" y="30" fill="#FFE6F3">Responsive</text>
+      </g>
+      <g transform="translate(878,0)">
+        <rect width="138" height="46" rx="23" fill="#1D0B26" fill-opacity="0.9" stroke="#34D399" stroke-opacity="0.5" stroke-width="1.5"/>
+        <circle cx="26" cy="23" r="5" fill="#34D399"/>
+        <text x="42" y="30" fill="#D1FAE5">Testing</text>
+      </g>
+      <g transform="translate(1034,0)">
+        <rect width="152" height="46" rx="23" fill="#1D0B26" fill-opacity="0.9" stroke="#FBBF24" stroke-opacity="0.5" stroke-width="1.5"/>
+        <circle cx="26" cy="23" r="5" fill="#FBBF24"/>
+        <text x="42" y="30" fill="#FEF3C7">Bundlers</text>
+      </g>
+      <g transform="translate(1204,0)">
+        <rect width="232" height="46" rx="23" fill="#1D0B26" fill-opacity="0.9" stroke="#E879F9" stroke-opacity="0.55" stroke-width="1.5"/>
+        <circle cx="26" cy="23" r="5" fill="#E879F9"/>
+        <text x="42" y="30" fill="#FAE8FF">Machine Learning</text>
+      </g>
+    </g>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <!-- Background -->
+    <rect width="1600" height="620" fill="url(#bg)"/>
+    <rect width="1600" height="620" fill="url(#dots)"/>
+    <rect width="1600" height="620" fill="url(#leftGlow)"/>
+    <ellipse cx="1290" cy="290" rx="440" ry="340" fill="url(#moonGlow)"/>
+
+    <!-- Subtle starfield -->
+    <g fill="#FFD1E8">
+      <circle cx="140" cy="70" r="1.4" opacity="0.45"/>
+      <circle cx="420" cy="48" r="1.2" opacity="0.35"/>
+      <circle cx="690" cy="82" r="1.6" opacity="0.5"/>
+      <circle cx="880" cy="110" r="1.2" opacity="0.4"/>
+      <circle cx="1010" cy="55" r="1.5" opacity="0.55"/>
+      <circle cx="1510" cy="88" r="1.4" opacity="0.45"/>
+      <circle cx="1060" cy="470" r="1.2" opacity="0.35"/>
+      <circle cx="1530" cy="510" r="1.6" opacity="0.45"/>
+    </g>
+
+    <!-- Distant silhouette hills -->
+    <path d="M0 570 Q280 515 560 555 T1120 540 T1600 560 L1600 620 L0 620 Z" fill="#0B0411" opacity="0.75"/>
+
+    <!-- Top-left sakura branch -->
+    <g opacity="0.85">
+      <path d="M-10 35 Q85 60 175 18 M75 46 Q115 80 148 92" fill="none" stroke="#2D1025" stroke-width="5" stroke-linecap="round"/>
+      <circle cx="32" cy="42" r="7" fill="#FF7AC6" opacity="0.85"/>
+      <circle cx="52" cy="26" r="6" fill="#FFB3DA" opacity="0.8"/>
+      <circle cx="88" cy="50" r="8" fill="#F43F98" opacity="0.8"/>
+      <circle cx="115" cy="34" r="6.5" fill="#FF9ED0" opacity="0.85"/>
+      <circle cx="144" cy="86" r="5.5" fill="#FF7AC6" opacity="0.75"/>
+      <circle cx="170" cy="20" r="6" fill="#FFB3DA" opacity="0.8"/>
+    </g>
+
+    <!-- Top-right sakura blossoms -->
+    <g opacity="0.85">
+      <path d="M1610 110 Q1520 135 1455 95 M1545 120 Q1495 162 1465 170" fill="none" stroke="#2D1025" stroke-width="5" stroke-linecap="round"/>
+      <circle cx="1565" cy="112" r="7" fill="#FF7AC6" opacity="0.85"/>
+      <circle cx="1530" cy="126" r="8" fill="#FFB3DA" opacity="0.8"/>
+      <circle cx="1488" cy="108" r="6.5" fill="#F43F98" opacity="0.85"/>
+      <circle cx="1462" cy="95" r="5.5" fill="#FF9ED0" opacity="0.8"/>
+      <circle cx="1474" cy="164" r="6" fill="#FF7AC6" opacity="0.75"/>
+    </g>
+
+    <!-- Drifting sakura petals -->
+    <g fill="#FF8AC8">
+      <ellipse class="petal" cx="310" cy="0" rx="6" ry="3.2" style="animation-delay:0s"/>
+      <ellipse class="petal" cx="670" cy="0" rx="5" ry="2.8" style="animation-delay:-3.2s"/>
+      <ellipse class="petal" cx="980" cy="0" rx="6.5" ry="3.5" style="animation-delay:-6.5s"/>
+      <ellipse class="petal" cx="1290" cy="0" rx="5.5" ry="3" style="animation-delay:-1.8s"/>
+      <ellipse class="petal" cx="1490" cy="0" rx="6" ry="3.2" style="animation-delay:-8.1s"/>
+    </g>
+
+    <!-- Right HUD Radar + Sakura Moon -->
+    <g transform="translate(1290, 295)">
+      <rect x="-210" y="-205" width="420" height="410" rx="18" fill="url(#radarGrid)" stroke="#FF7AC6" stroke-opacity="0.18" stroke-width="1"/>
+      <!-- HUD corner brackets -->
+      <g stroke="#FF9ED0" stroke-width="3" fill="none" filter="url(#glowSm)">
+        <path d="M-210 -165 V-205 H-170"/>
+        <path d="M170 -205 H210 V-165"/>
+        <path d="M-210 165 V205 H-170"/>
+        <path d="M170 205 H210 V165"/>
+      </g>
+      <!-- Orbital rings -->
+      <circle class="spin" r="168" fill="none" stroke="#FF7AC6" stroke-opacity="0.32" stroke-width="1.5" stroke-dasharray="10 18"/>
+      <circle class="spinr" r="144" fill="none" stroke="#C084FC" stroke-opacity="0.28" stroke-width="1.5" stroke-dasharray="45 22"/>
+      <!-- Moon -->
+      <g class="float">
+        <circle r="118" fill="#FF5FA2" opacity="0.22" filter="url(#glow)"/>
+        <circle r="112" fill="url(#moonBody)"/>
+        <!-- Subtle moon texture -->
+        <circle cx="-35" cy="-26" r="24" fill="#E11D84" opacity="0.14"/>
+        <circle cx="38" cy="22" r="32" fill="#9D1760" opacity="0.16"/>
+        <circle cx="-12" cy="48" r="16" fill="#BE185D" opacity="0.14"/>
+        <!-- Sakura branch crossing moon -->
+        <path d="M185 88 Q90 66 15 40 Q-40 20 -92 -6" fill="none" stroke="#220A1B" stroke-width="4.5" stroke-linecap="round"/>
+        <path d="M62 56 Q85 25 112 8" fill="none" stroke="#220A1B" stroke-width="3" stroke-linecap="round"/>
+        <circle cx="95" cy="65" r="7" fill="#FF8AC8"/>
+        <circle cx="52" cy="52" r="6" fill="#FFB8DF"/>
+        <circle cx="12" cy="38" r="5.5" fill="#FF6BB5"/>
+        <circle cx="-42" cy="14" r="5" fill="#FFB8DF"/>
+        <circle cx="108" cy="12" r="6" fill="#FF8AC8"/>
+        <circle cx="145" cy="78" r="7.5" fill="#F43F98"/>
+      </g>
+      <!-- HUD telemetry nodes -->
+      <circle cx="-178" cy="-12" r="18" fill="none" stroke="#FF8AC8" stroke-opacity="0.6" stroke-width="1.5"/>
+      <circle cx="-178" cy="-12" r="6" fill="#FF8AC8" filter="url(#glowSm)"/>
+      <circle cx="168" cy="-42" r="14" fill="none" stroke="#C084FC" stroke-opacity="0.6" stroke-width="1.5"/>
+      <circle cx="168" cy="-42" r="5" fill="#C084FC" filter="url(#glowSm)"/>
+      <line x1="-160" y1="-12" x2="-118" y2="-12" stroke="#FF8AC8" stroke-opacity="0.45" stroke-width="1.4"/>
+      <line x1="118" y1="-42" x2="154" y2="-42" stroke="#C084FC" stroke-opacity="0.45" stroke-width="1.4"/>
+    </g>
+
+    <!-- Status Pill -->
+    <g transform="translate(72, 60)">
+      <rect width="318" height="40" rx="20" fill="#FF6BB5" fill-opacity="0.1" stroke="#FF7AC6" stroke-opacity="0.45" stroke-width="1.4"/>
+      <circle cx="24" cy="20" r="5" fill="#4ADE80">
+        <animate attributeName="opacity" values="1;0.35;1" dur="2s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="24" cy="20" r="5" fill="none" stroke="#4ADE80" stroke-width="1.8">
+        <animate attributeName="r" values="5;14" dur="2s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.7;0" dur="2s" repeatCount="indefinite"/>
+      </circle>
+      <text class="mono" x="44" y="25" font-size="16" font-weight="600" fill="#FFD6EB" letter-spacing="1">STATUS: ONLINE • @sayyeone</text>
+    </g>
+
+    <!-- Main Name & Role -->
+    <text class="sans" x="70" y="218" font-size="94" font-weight="800" letter-spacing="2" fill="url(#nameFill)" filter="url(#glowSm)">ADISTY FATIKA</text>
+    <text class="sans" x="70" y="218" font-size="94" font-weight="800" letter-spacing="2" fill="url(#gShine)">ADISTY FATIKA</text>
+
+    <text class="mono" x="72" y="280" font-size="34" font-weight="700" letter-spacing="5" fill="#FF9ED0">FRONTEND ENGINEER</text>
+    <rect class="blink" x="518" y="250" width="5" height="34" rx="2" fill="#FF7AC6" filter="url(#glowSm)"/>
+
+    <text class="sans" x="72" y="328" font-size="24" font-weight="500" fill="#D8B4D4">Web Developer  •  AI Researcher  •  UI/UX Enthusiast</text>
+
+    <!-- Glowing rule -->
+    <rect x="72" y="356" width="880" height="3.5" rx="2" fill="url(#accentRule)" filter="url(#glowSm)"/>
+
+    <!-- Marquee Scrolling Chips ("Teks Berjalan") -->
+    <g mask="url(#chipMask)">
+      <!-- Row 1: Leftward -->
+      <g transform="translate(72, 396)">
+        <g>
+          <animateTransform attributeName="transform" type="translate" from="0 0" to="-1404 0" dur="30s" repeatCount="indefinite"/>
+          <use xlink:href="#row1" x="0" y="0"/>
+          <use xlink:href="#row1" x="1404" y="0"/>
+        </g>
+      </g>
+      <!-- Row 2: Rightward -->
+      <g transform="translate(72, 460)">
+        <g>
+          <animateTransform attributeName="transform" type="translate" from="-1454 0" to="0 0" dur="34s" repeatCount="indefinite"/>
+          <use xlink:href="#row2" x="0" y="0"/>
+          <use xlink:href="#row2" x="1454" y="0"/>
+        </g>
+      </g>
+    </g>
+
+    <!-- Bottom footer micro-bar -->
+    <text class="mono" x="72" y="576" font-size="15" letter-spacing="2" fill="#A67BA8">INDONESIA // CRAFTING INTERFACES &amp; INTELLIGENT SYSTEMS</text>
+    <text class="mono" x="1528" y="576" text-anchor="end" font-size="15" letter-spacing="1.5" fill="#FF9ED0">adistyfatika.my.id</text>
+
+    <!-- Bottom scanning beam -->
+    <rect x="0" y="614" width="1600" height="6" fill="url(#gBeam)"/>
+  </g>
+
+  <!-- Outer Cyberpunk HUD Frame -->
+  <rect x="1" y="1" width="1598" height="618" rx="26" fill="none" stroke="#FF7AC6" stroke-opacity="0.32" stroke-width="1.8"/>
+  <g stroke="#FF9ED0" stroke-width="3.5" fill="none" filter="url(#glowSm)">
+    <path d="M1 70 V26 A25 25 0 0 1 26 1 H78"/>
+    <path d="M1522 1 H1574 A25 25 0 0 1 1599 26 V70"/>
+    <path d="M1 550 V594 A25 25 0 0 0 26 619 H78"/>
+    <path d="M1522 619 H1574 A25 25 0 0 0 1599 594 V550"/>
+  </g>
+</svg>

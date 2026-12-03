@@ -1,0 +1,341 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="860" viewBox="0 0 1600 860" role="img" aria-labelledby="t d">
+  <title id="t">Frontend Development Architecture — Adisty Fatika</title>
+  <desc id="d">Animated frontend development architecture diagram covering Design, Logic, Performance, Development, Integration, and Deployment layers.</desc>
+  <defs>
+    <style>
+      .sans { font-family: 'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif; }
+      .mono { font-family: 'JetBrains Mono', 'SFMono-Regular', Consolas, monospace; }
+      .flow { stroke-dasharray: 10 14; animation: flow 1.5s linear infinite; }
+      .flowRev { stroke-dasharray: 10 14; animation: flowRev 1.5s linear infinite; }
+      @keyframes flow { to { stroke-dashoffset: -24; } }
+      @keyframes flowRev { to { stroke-dashoffset: 24; } }
+      .spin { transform-box: fill-box; transform-origin: center; animation: spin 14s linear infinite; }
+      @keyframes spin { to { transform: rotate(360deg); } }
+      .pulse { animation: pulse 2.6s ease-in-out infinite; }
+      @keyframes pulse { 0%, 100% { opacity: 0.45; } 50% { opacity: 1; } }
+      .scan { animation: scan 9s linear infinite; }
+      @keyframes scan { 0% { transform: translateY(-90px); } 100% { transform: translateY(860px); } }
+      @media (prefers-reduced-motion: reduce) {
+        .flow, .flowRev, .spin, .pulse, .scan { animation: none; }
+      }
+    </style>
+
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#09040F"/>
+      <stop offset="0.5" stop-color="#15071F"/>
+      <stop offset="1" stop-color="#0A0412"/>
+    </linearGradient>
+
+    <radialGradient id="centerGlow" cx="50%" cy="54%" r="48%">
+      <stop offset="0" stop-color="#FF5FA2" stop-opacity="0.18"/>
+      <stop offset="0.55" stop-color="#9333EA" stop-opacity="0.08"/>
+      <stop offset="1" stop-color="#09040F" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="cardBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#220C2B" stop-opacity="0.92"/>
+      <stop offset="1" stop-color="#120618" stop-opacity="0.95"/>
+    </linearGradient>
+
+    <linearGradient id="topBar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#FF7AC6"/>
+      <stop offset="0.5" stop-color="#FFB6DC"/>
+      <stop offset="1" stop-color="#C084FC"/>
+    </linearGradient>
+
+    <linearGradient id="netBar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#FF7AC6"/>
+      <stop offset="1" stop-color="#C084FC"/>
+    </linearGradient>
+
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#FF7AC6" stroke-opacity="0.055" stroke-width="1"/>
+    </pattern>
+
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="5" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+
+    <clipPath id="frame"><rect width="1600" height="860" rx="26"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <!-- Background -->
+    <rect width="1600" height="860" fill="url(#bg)"/>
+    <rect width="1600" height="860" fill="url(#grid)"/>
+    <rect width="1600" height="860" fill="url(#centerGlow)"/>
+    <rect class="scan" x="0" y="0" width="1600" height="90" fill="#FF7AC6" opacity="0.025"/>
+
+    <!-- Subtle top sakura accents -->
+    <g fill="#FF7AC6" opacity="0.55">
+      <circle cx="88" cy="84" r="2.2"/><circle cx="1512" cy="96" r="2.2"/>
+      <circle cx="420" cy="48" r="1.8"/><circle cx="1180" cy="54" r="1.8"/>
+    </g>
+
+    <!-- HUD Header Corners -->
+    <g stroke="#FF7AC6" stroke-opacity="0.5" stroke-width="1.6" fill="none">
+      <path d="M45 40 H155 L178 62 H240"/>
+      <path d="M1555 40 H1445 L1422 62 H1360"/>
+      <circle cx="45" cy="40" r="10" fill="#180820" stroke="#FF9ED0" stroke-width="2"/>
+      <circle cx="1555" cy="40" r="10" fill="#180820" stroke="#FF9ED0" stroke-width="2"/>
+      <circle cx="45" cy="40" r="4" fill="#FF9ED0"/>
+      <circle cx="1555" cy="40" r="4" fill="#FF9ED0"/>
+    </g>
+
+    <!-- Title & Subtitle -->
+    <text class="sans" x="800" y="88" text-anchor="middle" font-size="50" font-weight="800" letter-spacing="4" fill="#FFF0F8" filter="url(#glow)">FRONTEND DEVELOPMENT</text>
+    <text class="mono" x="800" y="128" text-anchor="middle" font-size="18" letter-spacing="3.5" fill="#E9B8D7">DESIGN  /  CODING  /  ARCHITECTURE  /  OPTIMIZATION  /  PERFORMANCE  /  STATE</text>
+    <rect x="480" y="148" width="640" height="2.5" rx="1.25" fill="url(#topBar)" opacity="0.7"/>
+
+    <!-- ================= CONNECTION LINES TO CENTER ================= -->
+    <g stroke="#6D285E" stroke-width="2" fill="none">
+      <!-- Left cards to center -->
+      <path d="M412 260 H495 L535 280"/>
+      <path d="M412 455 H535"/>
+      <path d="M412 650 H495 L535 630"/>
+      <!-- Right cards to center -->
+      <path d="M1188 260 H1105 L1065 280"/>
+      <path d="M1188 455 H1065"/>
+      <path d="M1188 650 H1105 L1065 630"/>
+      <!-- Center top pipeline -->
+      <line x1="636" y1="280" x2="764" y2="280"/>
+      <line x1="836" y1="280" x2="964" y2="280"/>
+      <!-- Center bottom pipeline -->
+      <line x1="594" y1="630" x2="704" y2="630"/>
+      <line x1="768" y1="630" x2="852" y2="630"/>
+      <line x1="916" y1="630" x2="996" y2="630"/>
+      <!-- Vertical center links -->
+      <path d="M800 330 V365 M725 365 H875 M725 365 V388 M875 365 V388"/>
+      <path d="M800 548 V575 M725 548 V575 H875 V548"/>
+    </g>
+
+    <!-- Animated flow overlays -->
+    <g stroke="#FF8AC8" stroke-width="2.2" fill="none" opacity="0.85">
+      <path class="flow" d="M412 260 H495 L535 280"/>
+      <path class="flow" d="M412 455 H535"/>
+      <path class="flow" d="M412 650 H495 L535 630"/>
+      <path class="flow" d="M1188 260 H1105 L1065 280"/>
+      <path class="flow" d="M1188 455 H1065"/>
+      <path class="flow" d="M1188 650 H1105 L1065 630"/>
+      <line class="flow" x1="636" y1="280" x2="764" y2="280"/>
+      <line class="flow" x1="836" y1="280" x2="964" y2="280"/>
+      <line class="flow" x1="594" y1="630" x2="704" y2="630"/>
+      <line class="flow" x1="768" y1="630" x2="852" y2="630"/>
+      <line class="flow" x1="916" y1="630" x2="996" y2="630"/>
+    </g>
+
+    <!-- Moving Data Packets -->
+    <circle r="4.5" fill="#FFE6F3" filter="url(#glow)">
+      <animateMotion dur="2.6s" repeatCount="indefinite" path="M636,280 L964,280"/>
+    </circle>
+    <circle r="4.5" fill="#FFE6F3" filter="url(#glow)">
+      <animateMotion dur="3.1s" begin="-1.1s" repeatCount="indefinite" path="M594,630 L996,630"/>
+    </circle>
+    <circle r="4" fill="#FF7AC6" filter="url(#glow)">
+      <animateMotion dur="2.2s" repeatCount="indefinite" path="M412,260 L495,260 L535,280"/>
+    </circle>
+    <circle r="4" fill="#C084FC" filter="url(#glow)">
+      <animateMotion dur="2.4s" begin="-0.7s" repeatCount="indefinite" path="M1188,455 L1065,455"/>
+    </circle>
+
+    <!-- ================= LEFT 3 CARDS ================= -->
+    <!-- Card L1: Design Layer -->
+    <g transform="translate(52, 180)">
+      <rect width="360" height="162" rx="16" fill="url(#cardBg)" stroke="#FF7AC6" stroke-opacity="0.55" stroke-width="1.6"/>
+      <rect x="24" y="0" width="312" height="3.5" rx="2" fill="url(#topBar)"/>
+      <text class="mono" x="26" y="34" font-size="14" font-weight="600" letter-spacing="1.5" fill="#FF9ED0">DESIGN LAYER:</text>
+      <text class="sans" x="26" y="64" font-size="22" font-weight="800" fill="#FFFFFF">UI &amp; INTERACTION</text>
+      <line x1="26" y1="78" x2="334" y2="78" stroke="#FF7AC6" stroke-opacity="0.22"/>
+      <circle cx="32" cy="100" r="3" fill="#FF7AC6"/><text class="sans" x="46" y="105" font-size="16" fill="#F3D5E8">Mobile-first layouts</text>
+      <circle cx="32" cy="123" r="3" fill="#FF7AC6"/><text class="sans" x="46" y="128" font-size="16" fill="#F3D5E8">Interactive animations</text>
+      <circle cx="32" cy="146" r="3" fill="#FF7AC6"/><text class="sans" x="46" y="151" font-size="16" fill="#F3D5E8">High-fidelity prototyping</text>
+      <circle class="pulse" cx="360" cy="80" r="5" fill="#FF8AC8" filter="url(#glow)"/>
+    </g>
+
+    <!-- Card L2: Logic Layer -->
+    <g transform="translate(52, 374)">
+      <rect width="360" height="162" rx="16" fill="url(#cardBg)" stroke="#FF7AC6" stroke-opacity="0.55" stroke-width="1.6"/>
+      <rect x="24" y="0" width="312" height="3.5" rx="2" fill="url(#topBar)"/>
+      <text class="mono" x="26" y="34" font-size="14" font-weight="600" letter-spacing="1.5" fill="#FF9ED0">LOGIC LAYER:</text>
+      <text class="sans" x="26" y="64" font-size="22" font-weight="800" fill="#FFFFFF">APP STATE</text>
+      <line x1="26" y1="78" x2="334" y2="78" stroke="#FF7AC6" stroke-opacity="0.22"/>
+      <circle cx="32" cy="100" r="3" fill="#FF7AC6"/><text class="sans" x="46" y="105" font-size="16" fill="#F3D5E8">State management</text>
+      <circle cx="32" cy="123" r="3" fill="#FF7AC6"/><text class="sans" x="46" y="128" font-size="16" fill="#F3D5E8">Data fetching &amp; caching</text>
+      <circle cx="32" cy="146" r="3" fill="#FF7AC6"/><text class="sans" x="46" y="151" font-size="16" fill="#F3D5E8">Client-side routing</text>
+      <circle class="pulse" cx="360" cy="81" r="5" fill="#FF8AC8" filter="url(#glow)" style="animation-delay:-0.8s"/>
+    </g>
+
+    <!-- Card L3: Performance Layer -->
+    <g transform="translate(52, 568)">
+      <rect width="360" height="162" rx="16" fill="url(#cardBg)" stroke="#FF7AC6" stroke-opacity="0.55" stroke-width="1.6"/>
+      <rect x="24" y="0" width="312" height="3.5" rx="2" fill="url(#topBar)"/>
+      <text class="mono" x="26" y="34" font-size="14" font-weight="600" letter-spacing="1.5" fill="#FF9ED0">PERFORMANCE LAYER:</text>
+      <text class="sans" x="26" y="64" font-size="22" font-weight="800" fill="#FFFFFF">OPTIMIZATION</text>
+      <line x1="26" y1="78" x2="334" y2="78" stroke="#FF7AC6" stroke-opacity="0.22"/>
+      <circle cx="32" cy="100" r="3" fill="#FF7AC6"/><text class="sans" x="46" y="105" font-size="16" fill="#F3D5E8">Code splitting &amp; lazy loading</text>
+      <circle cx="32" cy="123" r="3" fill="#FF7AC6"/><text class="sans" x="46" y="128" font-size="16" fill="#F3D5E8">Asset &amp; bundle optimization</text>
+      <circle cx="32" cy="146" r="3" fill="#FF7AC6"/><text class="sans" x="46" y="151" font-size="16" fill="#F3D5E8">Responsive assets</text>
+      <circle class="pulse" cx="360" cy="82" r="5" fill="#FF8AC8" filter="url(#glow)" style="animation-delay:-1.6s"/>
+    </g>
+
+    <!-- ================= RIGHT 3 CARDS ================= -->
+    <!-- Card R1: Development Layer -->
+    <g transform="translate(1188, 180)">
+      <rect width="360" height="162" rx="16" fill="url(#cardBg)" stroke="#C084FC" stroke-opacity="0.55" stroke-width="1.6"/>
+      <rect x="24" y="0" width="312" height="3.5" rx="2" fill="url(#topBar)"/>
+      <text class="mono" x="26" y="34" font-size="14" font-weight="600" letter-spacing="1.5" fill="#D8B4FE">DEVELOPMENT LAYER:</text>
+      <text class="sans" x="26" y="64" font-size="22" font-weight="800" fill="#FFFFFF">CRAFTING</text>
+      <line x1="26" y1="78" x2="334" y2="78" stroke="#C084FC" stroke-opacity="0.22"/>
+      <circle cx="32" cy="100" r="3" fill="#C084FC"/><text class="sans" x="46" y="105" font-size="16" fill="#EDE9FE">Component-driven development</text>
+      <circle cx="32" cy="123" r="3" fill="#C084FC"/><text class="sans" x="46" y="128" font-size="16" fill="#EDE9FE">Accessible (a11y) interfaces</text>
+      <circle cx="32" cy="146" r="3" fill="#C084FC"/><text class="sans" x="46" y="151" font-size="16" fill="#EDE9FE">Type-safe architecture</text>
+      <circle class="pulse" cx="0" cy="80" r="5" fill="#C084FC" filter="url(#glow)" style="animation-delay:-0.4s"/>
+    </g>
+
+    <!-- Card R2: Integration Layer -->
+    <g transform="translate(1188, 374)">
+      <rect width="360" height="162" rx="16" fill="url(#cardBg)" stroke="#C084FC" stroke-opacity="0.55" stroke-width="1.6"/>
+      <rect x="24" y="0" width="312" height="3.5" rx="2" fill="url(#topBar)"/>
+      <text class="mono" x="26" y="34" font-size="14" font-weight="600" letter-spacing="1.5" fill="#D8B4FE">INTEGRATION LAYER:</text>
+      <text class="sans" x="26" y="64" font-size="22" font-weight="800" fill="#FFFFFF">API &amp; BACKEND</text>
+      <line x1="26" y1="78" x2="334" y2="78" stroke="#C084FC" stroke-opacity="0.22"/>
+      <circle cx="32" cy="100" r="3" fill="#C084FC"/><text class="sans" x="46" y="105" font-size="16" fill="#EDE9FE">REST &amp; GraphQL consumption</text>
+      <circle cx="32" cy="123" r="3" fill="#C084FC"/><text class="sans" x="46" y="128" font-size="16" fill="#EDE9FE">Server-side rendering (SSR)</text>
+      <circle cx="32" cy="146" r="3" fill="#C084FC"/><text class="sans" x="46" y="151" font-size="16" fill="#EDE9FE">Authentications &amp; OAuth</text>
+      <circle class="pulse" cx="0" cy="81" r="5" fill="#C084FC" filter="url(#glow)" style="animation-delay:-1.2s"/>
+    </g>
+
+    <!-- Card R3: Deployment Layer -->
+    <g transform="translate(1188, 568)">
+      <rect width="360" height="162" rx="16" fill="url(#cardBg)" stroke="#C084FC" stroke-opacity="0.55" stroke-width="1.6"/>
+      <rect x="24" y="0" width="312" height="3.5" rx="2" fill="url(#topBar)"/>
+      <text class="mono" x="26" y="34" font-size="14" font-weight="600" letter-spacing="1.5" fill="#D8B4FE">DEPLOYMENT LAYER:</text>
+      <text class="sans" x="26" y="64" font-size="22" font-weight="800" fill="#FFFFFF">LIVE SITE</text>
+      <line x1="26" y1="78" x2="334" y2="78" stroke="#C084FC" stroke-opacity="0.22"/>
+      <circle cx="32" cy="100" r="3" fill="#C084FC"/><text class="sans" x="46" y="105" font-size="16" fill="#EDE9FE">CI/CD &amp; version control (Git)</text>
+      <circle cx="32" cy="123" r="3" fill="#C084FC"/><text class="sans" x="46" y="128" font-size="16" fill="#EDE9FE">Edge / Serverless deployments</text>
+      <circle cx="32" cy="146" r="3" fill="#C084FC"/><text class="sans" x="46" y="151" font-size="16" fill="#EDE9FE">Analytics &amp; monitoring</text>
+      <circle class="pulse" cx="0" cy="82" r="5" fill="#C084FC" filter="url(#glow)" style="animation-delay:-2s"/>
+    </g>
+
+    <!-- ================= CENTER ARCHITECTURE DIAGRAM ================= -->
+    <!-- Top Row Icons -->
+    <!-- GitHub / Code Push -->
+    <g transform="translate(596, 260)">
+      <circle r="34" fill="#210B2A" stroke="#FF8AC8" stroke-width="2.2" filter="url(#glow)"/>
+      <path d="M0 -18 C-10 -18 -18 -10 -18 0 C-18 8 -13 14.5 -6 17 C-5 17.2 -4.7 16.5 -4.7 16 V12.5 C-9.6 13.5 -10.6 10.4 -10.6 10.4 C-11.4 8.3 -12.6 7.8 -12.6 7.8 C-14.2 6.7 -12.5 6.7 -12.5 6.7 C-10.7 6.8 -9.7 8.5 -9.7 8.5 C-8.1 11.2 -5.6 10.4 -4.6 10 C-4.4 8.8 -4 8 -3.5 7.6 C-7.4 7.2 -11.5 5.6 -11.5 -1.1 C-11.5 -3 -10.8 -4.6 -9.7 -5.8 C-9.9 -6.2 -10.5 -8.1 -9.5 -10.5 C-9.5 -10.5 -8 -11 -4.7 -8.7 C-3.3 -9.1 -1.7 -9.3 0 -9.3 C1.7 -9.3 3.3 -9.1 4.7 -8.7 C8 -11 9.5 -10.5 9.5 -10.5 C10.5 -8.1 9.9 -6.2 9.7 -5.8 C10.8 -4.6 11.5 -3 11.5 -1.1 C11.5 5.6 7.4 7.2 3.5 7.6 C4.1 8.1 4.7 9.2 4.7 10.9 V16 C4.7 16.5 5 17.2 6 17 C13 14.5 18 8 18 0 C18 -10 10 -18 0 -18 Z" fill="#FFB8DF"/>
+      <text class="sans" x="0" y="56" text-anchor="middle" font-size="16" font-weight="600" fill="#FFE6F3">GitHub / Code push</text>
+    </g>
+
+    <!-- Build / CI (Gear) -->
+    <g transform="translate(800, 260)">
+      <circle r="34" fill="#210B2A" stroke="#FF8AC8" stroke-width="2.2" filter="url(#glow)"/>
+      <g class="spin" stroke="#FFB8DF" stroke-width="2.6" fill="none">
+        <circle r="11"/>
+        <path d="M0 -19 V-14 M0 14 V19 M-19 0 H-14 M14 0 H19 M-13.5 -13.5 L-10 -10 M10 10 L13.5 13.5 M13.5 -13.5 L10 -10 M-10 10 L-13.5 13.5"/>
+      </g>
+      <text class="sans" x="0" y="56" text-anchor="middle" font-size="16" font-weight="600" fill="#FFE6F3">Build / CI</text>
+    </g>
+
+    <!-- Edge CDN (Cloud) -->
+    <g transform="translate(1004, 260)">
+      <circle r="34" fill="#210B2A" stroke="#C084FC" stroke-width="2.2" filter="url(#glow)"/>
+      <path d="M-14 10 H14 A9 9 0 0 0 15 -7 A13 13 0 0 0 -10 -10 A10 10 0 0 0 -14 10 Z" fill="none" stroke="#E9D5FF" stroke-width="2.6" stroke-linejoin="round"/>
+      <text class="sans" x="0" y="56" text-anchor="middle" font-size="16" font-weight="600" fill="#F3E8FF">Edge CDN</text>
+    </g>
+
+    <!-- Middle Core: CLIENT <-> SERVER / API -->
+    <!-- CLIENT Box -->
+    <g transform="translate(556, 392)">
+      <rect width="186" height="122" rx="14" fill="#1F0B29" stroke="#FF8AC8" stroke-width="2.2" filter="url(#glow)"/>
+      <line x1="0" y1="28" x2="186" y2="28" stroke="#FF8AC8" stroke-opacity="0.45" stroke-width="1.5"/>
+      <circle cx="18" cy="14" r="3.5" fill="#FF7AC6"/>
+      <circle cx="31" cy="14" r="3.5" fill="#FBBF24"/>
+      <circle cx="44" cy="14" r="3.5" fill="#4ADE80"/>
+      <text class="mono" x="93" y="55" text-anchor="middle" font-size="16" fill="#FFB8DF">&lt;code&gt;</text>
+      <text class="mono" x="93" y="80" text-anchor="middle" font-size="18" font-weight="700" fill="#FFFFFF">JavaScript</text>
+      <text class="mono" x="93" y="105" text-anchor="middle" font-size="16" fill="#FFB8DF">&lt;/DOM&gt;</text>
+      <text class="sans" x="93" y="148" text-anchor="middle" font-size="18" font-weight="700" letter-spacing="1.5" fill="#FFE6F3">CLIENT</text>
+    </g>
+
+    <!-- Bidirectional Arrows -->
+    <g transform="translate(758, 430)">
+      <path d="M0 10 H72 M62 0 L74 10 L62 20" fill="none" stroke="#FF8AC8" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" filter="url(#glow)"/>
+      <path d="M84 36 H12 M22 26 L10 36 L22 46" fill="none" stroke="#C084FC" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" filter="url(#glow)"/>
+      <circle r="4.5" fill="#FFFFFF" filter="url(#glow)">
+        <animateMotion dur="1.6s" repeatCount="indefinite" path="M0,10 H74"/>
+      </circle>
+      <circle r="4.5" fill="#FFFFFF" filter="url(#glow)">
+        <animateMotion dur="1.6s" begin="-0.8s" repeatCount="indefinite" path="M84,36 H10"/>
+      </circle>
+    </g>
+
+    <!-- SERVER / API Box -->
+    <g transform="translate(860, 392)">
+      <rect width="186" height="122" rx="14" fill="#1F0B29" stroke="#C084FC" stroke-width="2.2" filter="url(#glow)"/>
+      <!-- Database cylinder -->
+      <ellipse cx="86" cy="36" rx="34" ry="11" fill="#2A1038" stroke="#E9D5FF" stroke-width="2.2"/>
+      <path d="M52 36 V84 C52 90 120 90 120 84 V36" fill="#220C2B" stroke="#E9D5FF" stroke-width="2.2"/>
+      <path d="M52 52 C52 58 120 58 120 52" fill="none" stroke="#E9D5FF" stroke-width="2"/>
+      <path d="M52 68 C52 74 120 74 120 68" fill="none" stroke="#E9D5FF" stroke-width="2"/>
+      <!-- API gear badge -->
+      <circle cx="128" cy="74" r="21" fill="#15071F" stroke="#FF8AC8" stroke-width="2.4"/>
+      <text class="mono" x="128" y="79" text-anchor="middle" font-size="13" font-weight="800" fill="#FFB8DF">API</text>
+      <text class="sans" x="93" y="148" text-anchor="middle" font-size="18" font-weight="700" letter-spacing="1.5" fill="#F3E8FF">SERVER / API</text>
+    </g>
+
+    <!-- Bottom Row Icons -->
+    <g transform="translate(566, 630)">
+      <circle r="29" fill="#210B2A" stroke="#FF8AC8" stroke-width="2" filter="url(#glow)"/>
+      <circle r="15" fill="none" stroke="#FFB8DF" stroke-width="2"/>
+      <ellipse rx="7" ry="15" fill="none" stroke="#FFB8DF" stroke-width="1.6"/>
+      <line x1="-15" y1="0" x2="15" y2="0" stroke="#FFB8DF" stroke-width="1.6"/>
+      <text class="sans" x="0" y="50" text-anchor="middle" font-size="15" font-weight="600" fill="#FFE6F3">GitHub /</text>
+      <text class="sans" x="0" y="68" text-anchor="middle" font-size="15" font-weight="600" fill="#FFE6F3">Code push</text>
+    </g>
+
+    <g transform="translate(736, 630)">
+      <circle r="29" fill="#210B2A" stroke="#FF8AC8" stroke-width="2" filter="url(#glow)"/>
+      <g class="spin" stroke="#FFB8DF" stroke-width="2.3" fill="none">
+        <circle r="9.5"/>
+        <path d="M0 -16 V-12 M0 12 V16 M-16 0 H-12 M12 0 H16 M-11.5 -11.5 L-8.5 -8.5 M8.5 8.5 L11.5 11.5 M11.5 -11.5 L8.5 -8.5 M-8.5 8.5 L-11.5 11.5"/>
+      </g>
+      <text class="sans" x="0" y="50" text-anchor="middle" font-size="15" font-weight="600" fill="#FFE6F3">Build / CI</text>
+    </g>
+
+    <g transform="translate(884, 630)">
+      <circle r="29" fill="#210B2A" stroke="#FF8AC8" stroke-width="2" filter="url(#glow)"/>
+      <polygon points="0,-16 15,-8 15,8 0,16 -15,8 -15,-8" fill="none" stroke="#FFB8DF" stroke-width="2"/>
+      <path d="M-15 -8 L0 0 L15 -8 M0 0 V16" fill="none" stroke="#FFB8DF" stroke-width="2"/>
+      <text class="sans" x="0" y="50" text-anchor="middle" font-size="15" font-weight="600" fill="#FFE6F3">bundle</text>
+    </g>
+
+    <g transform="translate(1028, 630)">
+      <circle r="29" fill="#210B2A" stroke="#C084FC" stroke-width="2" filter="url(#glow)"/>
+      <path d="M-12 8 H12 A7.5 7.5 0 0 0 13 -6 A11 11 0 0 0 -8 -8 A8.5 8.5 0 0 0 -12 8 Z" fill="none" stroke="#E9D5FF" stroke-width="2.2" stroke-linejoin="round"/>
+      <text class="sans" x="0" y="50" text-anchor="middle" font-size="15" font-weight="600" fill="#F3E8FF">Edge CDN</text>
+    </g>
+
+    <!-- ================= FOOTER BAR ================= -->
+    <text class="mono" x="52" y="810" font-size="14" letter-spacing="1.5" fill="#9D74A8">ARCH // MODULAR COMPONENT PIPELINE</text>
+
+    <text class="mono" x="800" y="790" text-anchor="middle" font-size="14" letter-spacing="2" fill="#D8B4D4">NETWORK STATUS: OPTIMAL</text>
+    <rect x="610" y="803" width="380" height="8" rx="4" fill="#261030" stroke="#FF7AC6" stroke-opacity="0.3"/>
+    <rect x="610" y="803" width="180" height="8" rx="4" fill="url(#netBar)" filter="url(#glow)">
+      <animate attributeName="x" values="610;810;610" dur="4s" repeatCount="indefinite"/>
+    </rect>
+
+    <text class="mono" x="1548" y="790" text-anchor="end" font-size="14" fill="#C999CE">@sayyeone</text>
+    <text class="mono" x="1548" y="816" text-anchor="end" font-size="16" font-weight="700" letter-spacing="2" fill="#FF9ED0">SPEED UP / SIZE DOWN</text>
+  </g>
+
+  <!-- Outer Frame & Corner Brackets -->
+  <rect x="1" y="1" width="1598" height="858" rx="26" fill="none" stroke="#FF7AC6" stroke-opacity="0.3" stroke-width="1.8"/>
+  <g stroke="#FF9ED0" stroke-width="3.5" fill="none" filter="url(#glow)">
+    <path d="M1 72 V26 A25 25 0 0 1 26 1 H80"/>
+    <path d="M1520 1 H1574 A25 25 0 0 1 1599 26 V72"/>
+    <path d="M1 788 V834 A25 25 0 0 0 26 859 H80"/>
+    <path d="M1520 859 H1574 A25 25 0 0 0 1599 834 V788"/>
+  </g>
+</svg>
