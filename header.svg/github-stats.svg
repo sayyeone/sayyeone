@@ -173,7 +173,7 @@
     <text x="472" y="229" text-anchor="middle" font-size="12" font-weight="600" fill="#D8A7CC">days</text>
     <text x="574" y="172" font-size="19" font-weight="700" fill="#FFF0F8">Longest streak</text>
     <text x="574" y="198" font-size="14" fill="#FF9ED0" font-weight="600">2026-09-06 to 2026-09-11</text>
-    <text x="574" y="226" font-size="13" fill="#D8A7CC">70 followers on GitHub</text>
+    <text x="574" y="226" font-size="13" fill="#D8A7CC">69 followers on GitHub</text>
 
     <rect x="860" y="96" width="300" height="190" rx="20" fill="#FFFFFF" fill-opacity="0.04" stroke="#C084FC" stroke-opacity="0.22" stroke-width="1"/>
     <text x="888" y="138" font-size="15" font-weight="600" fill="#D8A7CC">Public repositories</text>
@@ -250,11 +250,11 @@
 <rect class="b" x="626.4" y="463.6" width="26" height="8.4" rx="5" fill="url(#bar)" style="animation:kb12 14s infinite"/>
 <rect class="b" x="669.2" y="463.6" width="26" height="8.4" rx="5" fill="url(#bar)" style="animation:kb13 14s infinite"/>
 <rect class="b" x="712.0" y="463.6" width="26" height="8.4" rx="5" fill="url(#bar)" style="animation:kb14 14s infinite"/>
-<rect class="b" x="754.8" y="463.6" width="26" height="8.4" rx="5" fill="url(#bar)" style="animation:kb15 14s infinite"/>
+<rect class="b" x="754.8" y="455.3" width="26" height="16.7" rx="5" fill="url(#bar)" style="animation:kb15 14s infinite"/>
 <rect class="b" x="797.7" y="463.6" width="26" height="8.4" rx="5" fill="url(#bar)" style="animation:kb16 14s infinite"/>
 <rect class="b" x="840.5" y="469.0" width="26" height="3.0" rx="5" fill="url(#bar)" style="animation:kb17 14s infinite"/>
 <rect class="b" x="883.3" y="469.0" width="26" height="3.0" rx="5" fill="url(#bar)" style="animation:kb18 14s infinite"/>
-<rect class="b" x="926.2" y="430.2" width="26" height="41.8" rx="5" fill="url(#barPeak)" style="animation:kb19 14s infinite"/>
+<rect class="b" x="926.2" y="438.5" width="26" height="33.5" rx="5" fill="url(#barPeak)" style="animation:kb19 14s infinite"/>
 <rect class="b" x="969.0" y="380.0" width="26" height="92.0" rx="5" fill="url(#barPeak)" style="animation:kb20 14s infinite"/>
 <rect class="b" x="1011.8" y="388.4" width="26" height="83.6" rx="5" fill="url(#barPeak)" style="animation:kb21 14s infinite"/>
 <rect class="b" x="1054.7" y="405.1" width="26" height="66.9" rx="5" fill="url(#barPeak)" style="animation:kb22 14s infinite"/>
@@ -282,12 +282,20 @@
       <g transform="translate(636, 612)">
     <rect width="498" height="36" rx="9" fill="#FF7AC6" fill-opacity="0.06" stroke="#FF7AC6" stroke-opacity="0.22"/>
     <rect x="8" y="7" width="66" height="22" rx="6" fill="#FF7AC6" fill-opacity="0.18"/>
+    <text class="mono" x="41" y="22" text-anchor="middle" font-size="11.5" font-weight="700" fill="#FF9ED0">f2f3f97</text>
+    <text class="mono" x="84" y="16" font-size="11.5" font-weight="700" fill="#C084FC">sayyeone</text>
+    <text class="sans" x="488" y="16" text-anchor="end" font-size="11" fill="#A67BA8">2026-12-11 15:16 WIB</text>
+    <text class="sans" x="84" y="31" font-size="12" fill="#F8E7F2">chore: update real GitHub commit stats</text>
+  </g>
+  <g transform="translate(636, 656)">
+    <rect width="498" height="36" rx="9" fill="#FF7AC6" fill-opacity="0.06" stroke="#FF7AC6" stroke-opacity="0.22"/>
+    <rect x="8" y="7" width="66" height="22" rx="6" fill="#FF7AC6" fill-opacity="0.18"/>
     <text class="mono" x="41" y="22" text-anchor="middle" font-size="11.5" font-weight="700" fill="#FF9ED0">9244f4f</text>
     <text class="mono" x="84" y="16" font-size="11.5" font-weight="700" fill="#C084FC">sayyeone</text>
     <text class="sans" x="488" y="16" text-anchor="end" font-size="11" fill="#A67BA8">2026-12-10 13:29 WIB</text>
     <text class="sans" x="84" y="31" font-size="12" fill="#F8E7F2">chore: update real GitHub commit stats</text>
   </g>
-  <g transform="translate(636, 656)">
+  <g transform="translate(636, 700)">
     <rect width="498" height="36" rx="9" fill="#FF7AC6" fill-opacity="0.06" stroke="#FF7AC6" stroke-opacity="0.22"/>
     <rect x="8" y="7" width="66" height="22" rx="6" fill="#FF7AC6" fill-opacity="0.18"/>
     <text class="mono" x="41" y="22" text-anchor="middle" font-size="11.5" font-weight="700" fill="#FF9ED0">845c693</text>
@@ -295,20 +303,12 @@
     <text class="sans" x="488" y="16" text-anchor="end" font-size="11" fill="#A67BA8">2026-12-09 09:13 WIB</text>
     <text class="sans" x="84" y="31" font-size="12" fill="#F8E7F2">chore: update real GitHub commit stats</text>
   </g>
-  <g transform="translate(636, 700)">
+  <g transform="translate(636, 744)">
     <rect width="498" height="36" rx="9" fill="#FF7AC6" fill-opacity="0.06" stroke="#FF7AC6" stroke-opacity="0.22"/>
     <rect x="8" y="7" width="66" height="22" rx="6" fill="#FF7AC6" fill-opacity="0.18"/>
     <text class="mono" x="41" y="22" text-anchor="middle" font-size="11.5" font-weight="700" fill="#FF9ED0">42c2113</text>
     <text class="mono" x="84" y="16" font-size="11.5" font-weight="700" fill="#C084FC">sayyeone</text>
     <text class="sans" x="488" y="16" text-anchor="end" font-size="11" fill="#A67BA8">2026-12-08 12:29 WIB</text>
-    <text class="sans" x="84" y="31" font-size="12" fill="#F8E7F2">chore: update real GitHub commit stats</text>
-  </g>
-  <g transform="translate(636, 744)">
-    <rect width="498" height="36" rx="9" fill="#FF7AC6" fill-opacity="0.06" stroke="#FF7AC6" stroke-opacity="0.22"/>
-    <rect x="8" y="7" width="66" height="22" rx="6" fill="#FF7AC6" fill-opacity="0.18"/>
-    <text class="mono" x="41" y="22" text-anchor="middle" font-size="11.5" font-weight="700" fill="#FF9ED0">72eefdf</text>
-    <text class="mono" x="84" y="16" font-size="11.5" font-weight="700" fill="#C084FC">sayyeone</text>
-    <text class="sans" x="488" y="16" text-anchor="end" font-size="11" fill="#A67BA8">2026-12-07 05:59 WIB</text>
     <text class="sans" x="84" y="31" font-size="12" fill="#F8E7F2">chore: update real GitHub commit stats</text>
   </g>
   </g>
