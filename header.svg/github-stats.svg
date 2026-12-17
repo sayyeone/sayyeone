@@ -240,8 +240,8 @@
 <rect class="b" x="198.1" y="469.0" width="26" height="3.0" rx="5" fill="url(#bar)" style="animation:kb2 14s infinite"/>
 <rect class="b" x="240.9" y="464.3" width="26" height="7.7" rx="5" fill="url(#bar)" style="animation:kb3 14s infinite"/>
 <rect class="b" x="283.7" y="469.0" width="26" height="3.0" rx="5" fill="url(#bar)" style="animation:kb4 14s infinite"/>
-<rect class="b" x="326.5" y="464.3" width="26" height="7.7" rx="5" fill="url(#bar)" style="animation:kb5 14s infinite"/>
-<rect class="b" x="369.4" y="469.0" width="26" height="3.0" rx="5" fill="url(#bar)" style="animation:kb6 14s infinite"/>
+<rect class="b" x="326.5" y="469.0" width="26" height="3.0" rx="5" fill="url(#bar)" style="animation:kb5 14s infinite"/>
+<rect class="b" x="369.4" y="464.3" width="26" height="7.7" rx="5" fill="url(#bar)" style="animation:kb6 14s infinite"/>
 <rect class="b" x="412.2" y="469.0" width="26" height="3.0" rx="5" fill="url(#bar)" style="animation:kb7 14s infinite"/>
 <rect class="b" x="455.0" y="469.0" width="26" height="3.0" rx="5" fill="url(#bar)" style="animation:kb8 14s infinite"/>
 <rect class="b" x="497.9" y="456.7" width="26" height="15.3" rx="5" fill="url(#bar)" style="animation:kb9 14s infinite"/>
@@ -282,12 +282,20 @@
       <g transform="translate(636, 612)">
     <rect width="498" height="36" rx="9" fill="#FF7AC6" fill-opacity="0.06" stroke="#FF7AC6" stroke-opacity="0.22"/>
     <rect x="8" y="7" width="66" height="22" rx="6" fill="#FF7AC6" fill-opacity="0.18"/>
+    <text class="mono" x="41" y="22" text-anchor="middle" font-size="11.5" font-weight="700" fill="#FF9ED0">02b2c67</text>
+    <text class="mono" x="84" y="16" font-size="11.5" font-weight="700" fill="#C084FC">sayyeone</text>
+    <text class="sans" x="488" y="16" text-anchor="end" font-size="11" fill="#A67BA8">2026-12-17 06:16 WIB</text>
+    <text class="sans" x="84" y="31" font-size="12" fill="#F8E7F2">chore: update real GitHub commit stats</text>
+  </g>
+  <g transform="translate(636, 656)">
+    <rect width="498" height="36" rx="9" fill="#FF7AC6" fill-opacity="0.06" stroke="#FF7AC6" stroke-opacity="0.22"/>
+    <rect x="8" y="7" width="66" height="22" rx="6" fill="#FF7AC6" fill-opacity="0.18"/>
     <text class="mono" x="41" y="22" text-anchor="middle" font-size="11.5" font-weight="700" fill="#FF9ED0">eac86d2</text>
     <text class="mono" x="84" y="16" font-size="11.5" font-weight="700" fill="#C084FC">sayyeone</text>
     <text class="sans" x="488" y="16" text-anchor="end" font-size="11" fill="#A67BA8">2026-12-16 14:49 WIB</text>
     <text class="sans" x="84" y="31" font-size="12" fill="#F8E7F2">chore: update real GitHub commit stats</text>
   </g>
-  <g transform="translate(636, 656)">
+  <g transform="translate(636, 700)">
     <rect width="498" height="36" rx="9" fill="#FF7AC6" fill-opacity="0.06" stroke="#FF7AC6" stroke-opacity="0.22"/>
     <rect x="8" y="7" width="66" height="22" rx="6" fill="#FF7AC6" fill-opacity="0.18"/>
     <text class="mono" x="41" y="22" text-anchor="middle" font-size="11.5" font-weight="700" fill="#FF9ED0">7a868b4</text>
@@ -295,21 +303,13 @@
     <text class="sans" x="488" y="16" text-anchor="end" font-size="11" fill="#A67BA8">2026-12-16 09:56 WIB</text>
     <text class="sans" x="84" y="31" font-size="12" fill="#F8E7F2">docs: clean emojis/em dashes and add 37-column au...</text>
   </g>
-  <g transform="translate(636, 700)">
+  <g transform="translate(636, 744)">
     <rect width="498" height="36" rx="9" fill="#FF7AC6" fill-opacity="0.06" stroke="#FF7AC6" stroke-opacity="0.22"/>
     <rect x="8" y="7" width="66" height="22" rx="6" fill="#FF7AC6" fill-opacity="0.18"/>
     <text class="mono" x="41" y="22" text-anchor="middle" font-size="11.5" font-weight="700" fill="#FF9ED0">c895729</text>
     <text class="mono" x="84" y="16" font-size="11.5" font-weight="700" fill="#C084FC">tubes-ka</text>
     <text class="sans" x="488" y="16" text-anchor="end" font-size="11" fill="#A67BA8">2026-12-15 23:31 WIB</text>
     <text class="sans" x="84" y="31" font-size="12" fill="#F8E7F2">first commit</text>
-  </g>
-  <g transform="translate(636, 744)">
-    <rect width="498" height="36" rx="9" fill="#FF7AC6" fill-opacity="0.06" stroke="#FF7AC6" stroke-opacity="0.22"/>
-    <rect x="8" y="7" width="66" height="22" rx="6" fill="#FF7AC6" fill-opacity="0.18"/>
-    <text class="mono" x="41" y="22" text-anchor="middle" font-size="11.5" font-weight="700" fill="#FF9ED0">d5974c5</text>
-    <text class="mono" x="84" y="16" font-size="11.5" font-weight="700" fill="#C084FC">sayyeone</text>
-    <text class="sans" x="488" y="16" text-anchor="end" font-size="11" fill="#A67BA8">2026-12-15 20:05 WIB</text>
-    <text class="sans" x="84" y="31" font-size="12" fill="#F8E7F2">chore: update real GitHub commit stats</text>
   </g>
   </g>
 </svg>
