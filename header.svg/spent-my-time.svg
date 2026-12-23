@@ -268,6 +268,7 @@
 
 
 
+
 <text class="sans" x="698" y="264" font-size="19" fill="#C999CE">Jul</text>
 <text class="sans" x="800" y="264" font-size="19" fill="#C999CE">Aug</text>
 <text class="sans" x="970" y="264" font-size="19" fill="#C999CE">Sep</text>
@@ -314,12 +315,13 @@
 
 
 
+
     <text class="sans" x="620" y="336" font-size="19" fill="#C999CE">Mon</text>
     <text class="sans" x="620" y="404" font-size="19" fill="#C999CE">Wed</text>
     <text class="sans" x="620" y="472" font-size="19" fill="#C999CE">Fri</text>
 
     <g>
-                                                                                  <rect class="cell" x="698" y="282" width="27" height="27" rx="6" fill="#6D2158" fill-opacity="0.85" style="animation-delay:0.00s"/>
+                                                                                    <rect class="cell" x="698" y="282" width="27" height="27" rx="6" fill="#6D2158" fill-opacity="0.85" style="animation-delay:0.00s"/>
   <rect class="cell" x="698" y="316" width="27" height="27" rx="6" fill="#A82A7B" fill-opacity="0.9" style="animation-delay:0.00s"/>
   <rect class="cell" x="698" y="350" width="27" height="27" rx="6" fill="#A82A7B" fill-opacity="0.9" style="animation-delay:0.00s"/>
   <rect class="cell" x="698" y="384" width="27" height="27" rx="6" fill="#A82A7B" fill-opacity="0.9" style="animation-delay:0.00s"/>
@@ -483,6 +485,8 @@
   <rect class="cell" x="1480" y="282" width="27" height="27" rx="6" fill="#E0409D" fill-opacity="0.95" style="animation-delay:10.35s"/>
   <rect class="cell" x="1480" y="316" width="27" height="27" rx="6" fill="#FF7AC6" fill-opacity="1" style="animation-delay:10.35s"/>
   <rect class="cell" x="1480" y="350" width="27" height="27" rx="6" fill="#FF7AC6" fill-opacity="1" style="animation-delay:10.35s"/>
+  <rect x="1480" y="384" width="27" height="27" rx="6" fill="#1B0E26" stroke="#331747" stroke-width="0.8"/>
+    
     
     
     
